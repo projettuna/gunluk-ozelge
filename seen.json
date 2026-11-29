@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 938,
+    "ok": 939,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1813,
+    "ok": 1814,
     "down": false
    }
   },
@@ -550,66 +550,6 @@
      "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-11-28T15:00:00.000Z",
      "e": "2026-12-01T09:00:00.000Z"
-    }
-   ],
-   "1": [
-    {
-     "n": "2026112804",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Sağanak ve gök gürültülü sağanak yağışların; yerel kuvvetli olması beklendiğinden sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T21:00:00.000Z",
-     "e": "2026-11-29T13:00:00.000Z"
-    }
-   ],
-   "31": [
-    {
-     "n": "2026112804",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Sağanak ve gök gürültülü sağanak yağışların; yerel kuvvetli olması beklendiğinden sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T21:00:00.000Z",
-     "e": "2026-11-29T13:00:00.000Z"
-    }
-   ],
-   "46": [
-    {
-     "n": "2026112804",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Sağanak ve gök gürültülü sağanak yağışların; yerel kuvvetli olması beklendiğinden sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T21:00:00.000Z",
-     "e": "2026-11-29T13:00:00.000Z"
-    }
-   ],
-   "80": [
-    {
-     "n": "2026112804",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Sağanak ve gök gürültülü sağanak yağışların; yerel kuvvetli olması beklendiğinden sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T21:00:00.000Z",
-     "e": "2026-11-29T13:00:00.000Z"
     }
    ],
    "2": [
