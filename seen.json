@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1036,
+    "ok": 1037,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1911,
+    "ok": 1912,
     "down": false
    }
   },
@@ -584,6 +584,23 @@
      "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-01T03:00:00.000Z",
      "e": "2026-12-03T06:00:00.000Z"
+    }
+   ],
+   "30": [
+    {
+     "n": "2026113008",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli yağmur ve karla karışık yağmur, 2000 metre rakım üzeri yükseklerde kuvvetli kar yağışları beklendiğinden ulaşımda aksamalar, su baskını, heyelan, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-01T20:59:00.000Z"
     }
    ]
   }
