@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1031,
+    "ok": 1032,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1906,
+    "ok": 1907,
     "down": false
    }
   },
@@ -122,6 +122,103 @@
  },
  "uyari_son": {
   "meteo": {
+   "22": [
+    {
+     "n": "2026113007",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-01T09:00:00.000Z",
+     "e": "2026-12-03T09:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "39": [
+    {
+     "n": "2026113007",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-01T09:00:00.000Z",
+     "e": "2026-12-03T09:00:00.000Z"
+    },
+    {
+     "n": "2026112901",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "Kırklareli'nin kuzeyinde kar yağışlarının yoğun olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-11-29T20:50:00.000Z",
+     "e": "2026-12-01T20:59:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "59": [
+    {
+     "n": "2026113007",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-01T09:00:00.000Z",
+     "e": "2026-12-03T09:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
    "41": [
     {
      "n": "2026113005",
@@ -240,34 +337,6 @@
      "m": "Aralıklarla kuvvetli (21-50 kg/m2) sağanak yağış bekleniyor. Yağışların 400 metre rakım üzeri yükseklerde yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte sel, su baskını, heyelan, ulaşımda aksamalar, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-11-30T13:00:00.000Z",
      "e": "2026-12-02T20:59:00.000Z"
-    }
-   ],
-   "39": [
-    {
-     "n": "2026112901",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kırklareli'nin kuzeyinde kar yağışlarının yoğun olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-11-29T20:50:00.000Z",
-     "e": "2026-12-01T20:59:00.000Z"
-    },
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
     }
    ],
    "10": [
@@ -414,21 +483,6 @@
      "e": "2026-12-03T06:00:00.000Z"
     }
    ],
-   "22": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    }
-   ],
    "35": [
     {
      "n": "2026112805",
@@ -475,21 +529,6 @@
     }
    ],
    "54": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    }
-   ],
-   "59": [
     {
      "n": "2026112805",
      "r": "yellow",
