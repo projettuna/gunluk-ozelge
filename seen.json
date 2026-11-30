@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1003,
+    "ok": 1004,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1878,
+    "ok": 1879,
     "down": false
    }
   },
@@ -123,6 +123,21 @@
  "uyari_son": {
   "meteo": {
    "37": [
+    {
+     "n": "2026113002",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Cide'nin doğusunda aralıklarla kuvvetli (21-50 kg/m2) sağanak yağış bekleniyor. Yağışların 400 metre rakım üzeri yükseklerde yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte sel, su baskını, heyelan, ulaşımda aksamalar, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-30T13:00:00.000Z",
+     "e": "2026-12-02T20:59:00.000Z"
+    },
     {
      "n": "2026113001",
      "r": "yellow",
