@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1095,
+    "ok": 1096,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1970,
+    "ok": 1971,
     "down": false
    }
   },
@@ -122,6 +122,380 @@
  },
  "uyari_son": {
   "meteo": {
+   "65": [
+    {
+     "n": "2026113009",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli yağmur ve karla karışık yağmur, 2000 metre rakım üzeri yükseklerde kuvvetli kar yağışları beklendiğinden ulaşımda aksamalar, su baskını, heyelan, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T12:00:00.000Z",
+     "e": "2026-12-01T20:59:00.000Z"
+    }
+   ],
+   "30": [
+    {
+     "n": "2026113008",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli yağmur ve karla karışık yağmur, 2000 metre rakım üzeri yükseklerde kuvvetli kar yağışları beklendiğinden ulaşımda aksamalar, su baskını, heyelan, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-01T20:59:00.000Z"
+    }
+   ],
+   "22": [
+    {
+     "n": "2026113007",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T09:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "39": [
+    {
+     "n": "2026113007",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T09:00:00.000Z"
+    },
+    {
+     "n": "2026112901",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "Kırklareli'nin kuzeyinde kar yağışlarının yoğun olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-11-29T20:50:00.000Z",
+     "e": "2026-12-01T20:59:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "59": [
+    {
+     "n": "2026113007",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T09:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "10": [
+    {
+     "n": "2026113006",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T15:00:00.000Z"
+    },
+    {
+     "n": "2026113003",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T03:00:00.000Z",
+     "e": "2026-12-03T06:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "16": [
+    {
+     "n": "2026113006",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T15:00:00.000Z"
+    },
+    {
+     "n": "2026113003",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T03:00:00.000Z",
+     "e": "2026-12-03T06:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "17": [
+    {
+     "n": "2026113006",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T15:00:00.000Z"
+    },
+    {
+     "n": "2026113003",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T03:00:00.000Z",
+     "e": "2026-12-03T06:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "77": [
+    {
+     "n": "2026113006",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T15:00:00.000Z"
+    },
+    {
+     "n": "2026113003",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T03:00:00.000Z",
+     "e": "2026-12-03T06:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "41": [
+    {
+     "n": "2026113005",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T03:00:00.000Z"
+    },
+    {
+     "n": "2026113003",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T03:00:00.000Z",
+     "e": "2026-12-03T06:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
+   "34": [
+    {
+     "n": "2026113004",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Rüzgarın; kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (60-80 km/saat, yer yer kısa süreli 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-01T09:00:00.000Z",
+     "e": "2026-12-03T15:00:00.000Z"
+    },
+    {
+     "n": "2026112805",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-11-28T15:00:00.000Z",
+     "e": "2026-12-01T09:00:00.000Z"
+    }
+   ],
    "37": [
     {
      "n": "2026113002",
@@ -171,90 +545,6 @@
      "e": "2026-12-02T20:59:00.000Z"
     }
    ],
-   "39": [
-    {
-     "n": "2026112901",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kırklareli'nin kuzeyinde kar yağışlarının yoğun olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-11-29T20:50:00.000Z",
-     "e": "2026-12-01T20:59:00.000Z"
-    },
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113007",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T09:00:00.000Z"
-    }
-   ],
-   "10": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113006",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T15:00:00.000Z"
-    },
-    {
-     "n": "2026113003",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T03:00:00.000Z",
-     "e": "2026-12-03T06:00:00.000Z"
-    }
-   ],
    "11": [
     {
      "n": "2026112805",
@@ -270,148 +560,6 @@
      "e": "2026-12-01T09:00:00.000Z"
     }
    ],
-   "16": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113006",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T15:00:00.000Z"
-    },
-    {
-     "n": "2026113003",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T03:00:00.000Z",
-     "e": "2026-12-03T06:00:00.000Z"
-    }
-   ],
-   "17": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113006",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T15:00:00.000Z"
-    },
-    {
-     "n": "2026113003",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T03:00:00.000Z",
-     "e": "2026-12-03T06:00:00.000Z"
-    }
-   ],
-   "22": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113007",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T09:00:00.000Z"
-    }
-   ],
-   "34": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113004",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (60-80 km/saat, yer yer kısa süreli 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T15:00:00.000Z"
-    }
-   ],
    "35": [
     {
      "n": "2026112805",
@@ -425,49 +573,6 @@
      "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-11-28T15:00:00.000Z",
      "e": "2026-12-01T09:00:00.000Z"
-    }
-   ],
-   "41": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113005",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T03:00:00.000Z"
-    },
-    {
-     "n": "2026113003",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T03:00:00.000Z",
-     "e": "2026-12-03T06:00:00.000Z"
     }
    ],
    "43": [
@@ -513,111 +618,6 @@
      "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-11-28T15:00:00.000Z",
      "e": "2026-12-01T09:00:00.000Z"
-    }
-   ],
-   "59": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113007",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden kuvvetli rüzgar ve fırtına (50-80 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T09:00:00.000Z"
-    }
-   ],
-   "77": [
-    {
-     "n": "2026112805",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden fırtına ve kısa süreli kuvvetli fırtına (70-90 km/saat) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-11-28T15:00:00.000Z",
-     "e": "2026-12-01T09:00:00.000Z"
-    },
-    {
-     "n": "2026113006",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Rüzgarın; kuzey yönlerden fırtına ve yer yer kuvvetli fırtına şeklinde (50-80 km/saat yer yer 90 km/sa) şeklinde esmesi beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-03T15:00:00.000Z"
-    },
-    {
-     "n": "2026113003",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Aralıklarla kuvvetli (21-50 kg/m2/12 saat) sağanak yağış bekleniyor. Yağışların 300- 400 metre rakım üzeri yükseklerde kuvvetli ve yer yer yoğun kar (20 cm üzeri) şeklinde olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, sel, su baskını, heyelan, yükseklerde buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T03:00:00.000Z",
-     "e": "2026-12-03T06:00:00.000Z"
-    }
-   ],
-   "65": [
-    {
-     "n": "2026113009",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Kuvvetli yağmur ve karla karışık yağmur, 2000 metre rakım üzeri yükseklerde kuvvetli kar yağışları beklendiğinden ulaşımda aksamalar, su baskını, heyelan, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T12:00:00.000Z",
-     "e": "2026-12-01T20:59:00.000Z"
-    }
-   ],
-   "30": [
-    {
-     "n": "2026113008",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış"
-     ],
-     "m": "Kuvvetli yağmur ve karla karışık yağmur, 2000 metre rakım üzeri yükseklerde kuvvetli kar yağışları beklendiğinden ulaşımda aksamalar, su baskını, heyelan, yükseklerde buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T09:00:00.000Z",
-     "e": "2026-12-01T20:59:00.000Z"
     }
    ]
   }
