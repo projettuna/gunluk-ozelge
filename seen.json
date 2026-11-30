@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1004,
+    "ok": 1005,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1879,
+    "ok": 1880,
     "down": false
    }
   },
@@ -181,9 +181,9 @@
      "k": [
       "kar"
      ],
-     "m": "Kar yağışlarının kuvvetli olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "m": "Kırklare'linin kuzeyinde kar yağışlarının yoğun olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-11-29T20:50:00.000Z",
-     "e": "2026-11-30T15:00:00.000Z"
+     "e": "2026-12-02T20:59:00.000Z"
     },
     {
      "n": "2026112805",
