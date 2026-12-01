@@ -100,34 +100,25 @@
   "2.7": "2026-11-09"
  },
  "madde_last_id": 578,
- "madde_text_day": "2026-11-30",
+ "madde_text_day": "2026-12-01",
  "event_remind_day": "2026-11-30",
  "uyari": {
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1102,
+    "ok": 1103,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1977,
+    "ok": 1978,
     "down": false
    }
   },
   "kesinti": {},
   "meteo_sent": {},
   "init": true,
-  "bitti": {
-   "Microsoft": {
-    "apps": [
-     "Outlook"
-    ],
-    "t": "2026-12-01T02:06+00:00",
-    "tb": true,
-    "end": "2026-12-01T04:06+00:00"
-   }
-  }
+  "bitti": {}
  },
  "uyari_son": {
   "meteo": {
