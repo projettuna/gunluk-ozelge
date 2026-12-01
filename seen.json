@@ -101,17 +101,17 @@
  },
  "madde_last_id": 578,
  "madde_text_day": "2026-12-01",
- "event_remind_day": "2026-11-30",
+ "event_remind_day": "2026-12-01",
  "uyari": {
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1114,
+    "ok": 1115,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 1989,
+    "ok": 1990,
     "down": false
    }
   },
