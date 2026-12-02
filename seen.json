@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1243,
+    "ok": 1244,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2118,
+    "ok": 2119,
     "down": false
    }
   },
@@ -206,36 +206,6 @@
      "m": "Kuvvetli kar (5-20 cm) yağışlarının oluşturacağı görüş mesafesinde düşüş, buzlanma ve don gibi ulaşımda yaşanabilecek olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-01T21:00:00.000Z",
      "e": "2026-12-02T11:00:00.000Z"
-    }
-   ],
-   "7": [
-    {
-     "n": "2026120105",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "kuvvetli kar (5-20 cm) yağışlarının; Seydişehir ile Antalya arasındaki ulaşım güzergahında görüş mesafesinde düşüş, buzlanma ve don gibi ulaşımda yaşanabilecek olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T15:00:00.000Z",
-     "e": "2026-12-02T03:00:00.000Z"
-    }
-   ],
-   "42": [
-    {
-     "n": "2026120105",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "kuvvetli kar (5-20 cm) yağışlarının; Seydişehir ile Antalya arasındaki ulaşım güzergahında görüş mesafesinde düşüş, buzlanma ve don gibi ulaşımda yaşanabilecek olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-01T15:00:00.000Z",
-     "e": "2026-12-02T03:00:00.000Z"
     }
    ],
    "33": [
