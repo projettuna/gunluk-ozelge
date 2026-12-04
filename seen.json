@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1576,
+    "ok": 1577,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2451,
+    "ok": 2452,
     "down": false
    }
   },
@@ -218,38 +218,6 @@
      "m": "Kıyılarda kuvvetli yağmur, iç ve yüksek kesimlerinde yoğun kar yağışı beklendiğinden başta buzlanma ve don olayı olmak üzere, sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-03T21:01:00.000Z",
      "e": "2026-12-04T15:00:00.000Z"
-    },
-    {
-     "n": "2026120301",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar"
-     ],
-     "m": "Kıyılarda kuvvetli yağmur, iç ve yüksek kesimlerinde yoğun kar yağışı beklendiğinden başta buzlanma ve don olayı olmak üzere, sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-03T21:01:00.000Z",
-     "e": "2026-12-04T09:00:00.000Z"
-    }
-   ],
-   "28": [
-    {
-     "n": "2026120301",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar"
-     ],
-     "m": "Kıyılarda kuvvetli yağmur, iç ve yüksek kesimlerinde yoğun kar yağışı beklendiğinden başta buzlanma ve don olayı olmak üzere, sel, su baskını, ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-03T21:01:00.000Z",
-     "e": "2026-12-04T09:00:00.000Z"
     }
    ]
   }
