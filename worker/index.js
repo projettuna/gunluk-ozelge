@@ -207,7 +207,7 @@ function excerpt(text, ws, max) {
   for (let i = 0; i < low.length; i += 800) { const win = low.slice(i, i + max); const sc = ws.reduce((a, w) => a + (win.split(w).length - 1), 0); if (sc > bestScore) { bestScore = sc; best = i; } }
   return (best ? "… " : "") + t.slice(best, best + max) + "…";
 }
-const KARAR = /Danıştay|Anayasa|Yargıtay/i;
+const KARAR = /Danıştay|Anayasa/i;
 const stripHtml = h => String(h || "").replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, " ").replace(/<br\s*\/?>|<\/p>|<\/div>/gi, "\n").replace(/<[^>]+>/g, " ")
   .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/[ \t]+/g, " ").replace(/\n\s*\n+/g, "\n\n").trim();
 // Danıştay karar arama (canlı; 18.11.2026'dan beri Bedesten altyapısında). Erişilemezse sessizce boş döner.
@@ -292,7 +292,7 @@ async function ask(req, env) {
   const sources = picked.map((x, i) => ({ n: i + 1, id: x.id || null, url: x.id ? null : x.url, tur: x.tur, title: x.title, meta: x.meta }));
   const ctx = picked.map((x, i) => `[${i + 1}] ${x.tur} · ${x.title}${x.meta ? " · " + x.meta : ""}\n${excerpt(x.metin || x.ozet || "", ws, 3000)}`).join("\n\n---\n\n");
   const system = `Sen Türkiye vergi mevzuatında ve vergi ceza hukukunda uzman, vergi müfettişlerine yardım eden bir asistansın. Kullanıcı bir vergi müfettişidir.
-Öncelik sırası: önce yargı kararları (vergi suçları ve vergi kaçakçılığı/VUK 359 için Yargıtay ceza daireleri; vergi tarhiyatı ve cezalar için Danıştay; Anayasa Mahkemesi), sonra kanun, tebliğ, sirküler ve özelgeler. Kararlarda esas/karar numarasını ve kararın sonucunu belirt.
+Öncelik sırası: önce yargı kararları (Danıştay ve Anayasa Mahkemesi), sonra kanun, tebliğ, sirküler ve özelgeler. Kararlarda esas/karar numarasını ve kararın sonucunu belirt.
 Verilen kaynaklara dayan ve her bilginin sonuna kaynağını [1], [2] biçiminde ekle. Kaynaklarda olmayan genel bilgiyi kullanırsan bunu "kaynaklarda yer almıyor, genel bilgi:" diye açıkça ayır; madde numarası, oran veya karar numarası uydurma.
 Gizlilik: Yüklenen belge resmî yazı, inceleme raporu, tutanak, "gizli"/"hizmete özel" ibareli bir belge ise ya da gerçek bir mükellefin ad/unvan, TCKN/VKN, adres gibi kimlik bilgilerini içeriyorsa, yanıtının başına kısa bir uyarı ekle ("Bu belge vergi mahremiyeti kapsamında olabilir; bu tür belgeleri yüklemeyiniz.") ve yanıtında bu kişisel bilgileri asla tekrar etme, yalnızca genel mevzuat değerlendirmesi yap.
 Kullanıcı fotoğraf veya belge yüklerse içeriğini müfettiş gözüyle incele: belge türü, tarih, taraflar, tutarlar, sahte veya muhteviyatı itibarıyla yanıltıcı belge işaretleri, eksik zorunlu bilgiler (VUK 230), tutarsızlıklar.
@@ -336,7 +336,7 @@ const TASLAK_KONULAR = {
   stopaj: "eksik tevkifat (stopaj) uygulaması",
   diger: "",
 };
-// Konu bazında kaynak arama ifadeleri (ilike kalıbı; "_" tek harf yerine geçer). Yargıtay ceza kararları yalnız suçla ilgili konularda.
+// Konu bazında kaynak arama ifadeleri (ilike kalıbı; "_" tek harf yerine geçer).
 const TASLAK_ARA = {
   sahte_kullanma: { p: ["sahte fatura", "sahte belge", "sahte_belge", "sahte faturalar"], ceza: true },
   sahte_duzenleme: { p: ["sahte fatura d_zenle", "sahte belge d_zenle", "sahte fatura", "sahte belge"], ceza: true },
@@ -432,7 +432,7 @@ async function emsal(req, env) {
   }
   rows = [...rows, ...await arsivAra(H, konuKey, ws)];
   const yg = x => /Yargıtay/i.test(x.tur || "");
-  if (!ara?.ceza) rows = rows.filter(x => !yg(x));
+  rows = rows.filter(x => !yg(x));  // Yargıtay kararları 2026-12-05 itibarıyla uygulamada yok
   const liveQ = ara ? (CQ[konuKey] || ara.p.filter(x => !x.includes("_"))[0] || konu) : konu;
   let live = (await danistayList(liveQ, 10).catch(() => [])) || [];
   if (!live.length && ara) live = (await danistayList(ara.p.find(x => !x.includes("_") && x !== liveQ) || konu.split(",")[0], 5).catch(() => [])) || [];
@@ -444,7 +444,7 @@ async function emsal(req, env) {
   const local = rows.map(x => ({ x, sc: score(x) })).filter(o => o.x.ars || o.sc >= (KARAR.test(o.x.tur || "") ? MIN : MIN - 3)).sort((a, b) => b.sc - a.sc).map(o => o.x);
   const seen = new Set(), key = x => (x.title || "").replace(/\s+/g, " ").toLocaleLowerCase("tr");
   const uniq = a => a.filter(x => { const k = key(x); if (seen.has(k)) return false; seen.add(k); return true; });
-  const kararlar = uniq([...local.filter(x => KARAR.test(x.tur || "") && !yg(x)).slice(0, 6), ...live, ...local.filter(yg).slice(0, 2)]).slice(0, 10);
+  const kararlar = uniq([...local.filter(x => KARAR.test(x.tur || "") && !yg(x)).slice(0, 6), ...live]).slice(0, 10);
   const idari = uniq(local.filter(x => !KARAR.test(x.tur || ""))).slice(0, 7);
   const all = [...kararlar, ...idari].map((x, i) => {
     const t = x.metin || x.ozet || "", h = KARAR.test(x.tur || "") ? hukumOf(t) : "", y = h ? kararYonu(h) : null;

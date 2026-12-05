@@ -881,9 +881,7 @@ def main():
             except Exception as e:  # noqa: BLE001
                 return f"HATA {getattr(e, 'code', e)}"
         print("Kayıt:", count("items?select=id"), "| metin dolu:", count("items?select=id&metin=neq."),
-              "| metin bekliyor:", count("items?select=id&metin=is.null"), "| not yazılmış:", count("items?select=id&yorum=not.is.null"),
-              "| Yargıtay:", count("items?select=id&tur=eq." + quote("Yargıtay (Ceza)")),
-              "| Yargıtay notsuz metinli:", count("items?select=id&yorum=is.null&metin=neq.&tur=eq." + quote("Yargıtay (Ceza)")))
+              "| metin bekliyor:", count("items?select=id&metin=is.null"), "| not yazılmış:", count("items?select=id&yorum=not.is.null"))
         return
 
     # Özelgeler

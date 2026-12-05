@@ -2,7 +2,7 @@
 """TMPRO nöbetçisi: sistemin parçalarını düzenli kontrol eder, sorun çıkınca yöneticinin telefonuna bildirim yollar.
 
 Kontroller: site, bildirim aktarıcısı, veritabanı, veri tazeliği, ana tarama işi, üye e-postaları,
-yapay zekâ anahtarı/kredisi, Yargıtay telefonu, veritabanı kurulumu.
+yapay zekâ anahtarı/kredisi, veritabanı kurulumu.
 Depo herkese açık: yalnızca kontrol adları ve sayılar yazdırılır.
 """
 import json
@@ -343,28 +343,6 @@ def uyarilar():
         bad("uyarılar", "uyari", "Meteorolojik uyarı / hizmet kesintisi özeti 3 saattir güncellenmedi")
 
 
-def phone():
-    # telefon her saatlik çalışmasında yargitay_ping yazar; yeni karar çıkmaması tek başına arıza değildir
-    rows, _ = db("private_settings?key=eq.yargitay_ping&select=value")
-    if rows:
-        p = json.loads(rows[0]["value"])
-        t, info = ts(p.get("t")), p.get("info") or {}
-        if t and NOW - t > timedelta(hours=6):
-            bad("telefon", "uyari", "Yargıtay telefonu 6 saattir çalışmıyor; telefon açık ve Wi-Fi'da mı? "
-                "Termux'u açıp 'sv-enable crond && termux-wake-lock' yazın.")
-        elif info.get("cokme"):
-            bad("telefon", "uyari", f"Yargıtay telefonundaki betik hata verdi: {info['cokme'][:150]}")
-        elif info.get("sorgu") and info.get("arama_hatasi", 0) >= info["sorgu"]:
-            bad("telefon", "uyari", "Yargıtay telefonu çalışıyor ama karar servisine ulaşamıyor (bedesten.adalet.gov.tr).")
-        return
-    # telefon henüz yeni betiğe geçmediyse eski ölçüt: son eklenen karar
-    rows, _ = db("items?select=created_at&tur=eq.Yarg%C4%B1tay%20(Ceza)&order=created_at.desc&limit=1")
-    last = ts(rows[0]["created_at"]) if rows else None
-    if last and NOW - last > timedelta(days=10):
-        bad("telefon", "uyari", "10 gündür Yargıtay kararı gelmedi; telefondaki betiğin güncellenmesi gerekiyor "
-            "(Termux: cd ~/tmpro && curl -fsSLO https://tmpro.tmproapp.workers.dev/turkiye/yargitay.py).")
-
-
 def gunaydin():
     """08:30 Günaydın: zamanlayıcı çalıştı mı, aktarıcı Apple/Google'a teslim etti mi, cihazlara kaç saniyede ulaştı."""
     tr = datetime.now(TR)
@@ -431,7 +409,7 @@ def main():
         print("Supabase ayarı yok")
         return
     for name, fn in (("site", site), ("aktarıcı", relay), ("veritabanı", database), ("kurulum", setup),
-                     ("tarama", main_job), ("kaynaklar", sources), ("üye girişi ve ekranlar", e2e), ("e-posta", mails), ("yedek", backup), ("yapay zekâ", ai), ("haberler", news_fresh), ("döviz ve altın", piyasa), ("zamanlayıcı", zamanlayici), ("uyarılar", uyarilar), ("telefon", phone), ("günaydın", gunaydin)):
+                     ("tarama", main_job), ("kaynaklar", sources), ("üye girişi ve ekranlar", e2e), ("e-posta", mails), ("yedek", backup), ("yapay zekâ", ai), ("haberler", news_fresh), ("döviz ve altın", piyasa), ("zamanlayıcı", zamanlayici), ("uyarılar", uyarilar), ("günaydın", gunaydin)):
         check(name, fn)
     if TEST:
         bad("deneme", "kritik", "Bu bir deneme uyarısıdır, nöbetçi çalışıyor")

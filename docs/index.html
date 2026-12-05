@@ -29,7 +29,7 @@
   --btn:#1d1d1f; --btn-text:#ffffff; --seg-on:#ffffff; --bar:rgba(249,249,249,.82);
   --shadow:0 1px 1px rgba(0,0,0,.02),0 4px 16px rgba(0,0,0,.04);
   --t-ozelge:#007aff; --t-teblig:#5856d6; --t-sirkuler:#30b0c7; --t-kanun:#ff3b30; --t-cb:#ff9500;
-  --t-ic:#8e8e93; --t-rg:#d4a200; --t-danistay:#34c759; --t-yargitay:#af52de; --t-aym:#ff2d55;
+  --t-ic:#8e8e93; --t-rg:#d4a200; --t-danistay:#34c759; --t-aym:#ff2d55;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#000000; --surface:#1c1c1e; --fill:rgba(118,118,128,.24); --fill-2:rgba(118,118,128,.16);
@@ -37,7 +37,7 @@
   --accent:#0a84ff; --gold:#e0b44e; --danger:#ff453a; --ok:#30d158;
   --btn:#ffffff; --btn-text:#000000; --seg-on:#636366; --bar:rgba(22,22,24,.8); --shadow:none;
   --t-ozelge:#0a84ff; --t-teblig:#5e5ce6; --t-sirkuler:#40c8e0; --t-kanun:#ff453a; --t-cb:#ff9f0a;
-  --t-ic:#98989d; --t-rg:#ffd60a; --t-danistay:#30d158; --t-yargitay:#bf5af2; --t-aym:#ff375f;
+  --t-ic:#98989d; --t-rg:#ffd60a; --t-danistay:#30d158; --t-aym:#ff375f;
 }}
 :root[data-theme="dark"]{
   --bg:#000000; --surface:#1c1c1e; --fill:rgba(118,118,128,.24); --fill-2:rgba(118,118,128,.16);
@@ -45,7 +45,7 @@
   --accent:#0a84ff; --gold:#e0b44e; --danger:#ff453a; --ok:#30d158;
   --btn:#ffffff; --btn-text:#000000; --seg-on:#636366; --bar:rgba(22,22,24,.8); --shadow:none;
   --t-ozelge:#0a84ff; --t-teblig:#5e5ce6; --t-sirkuler:#40c8e0; --t-kanun:#ff453a; --t-cb:#ff9f0a;
-  --t-ic:#98989d; --t-rg:#ffd60a; --t-danistay:#30d158; --t-yargitay:#bf5af2; --t-aym:#ff375f;
+  --t-ic:#98989d; --t-rg:#ffd60a; --t-danistay:#30d158; --t-aym:#ff375f;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--text)}
@@ -818,7 +818,7 @@ body.home::before{opacity:.85}
 const CFG = window.TMPRO_CONFIG;
 const sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true } });
 const TYPES = {"Özelge":"--t-ozelge","Tebliğ":"--t-teblig","Sirküler":"--t-sirkuler","Kanun":"--t-kanun","CB Kararı":"--t-cb",
-  "İç Genelge":"--t-ic","Resmî Gazete":"--t-rg","Yargıtay (Ceza)":"--t-yargitay","Danıştay (VUK 359)":"--t-danistay","Anayasa Mahkemesi":"--t-aym"};
+  "İç Genelge":"--t-ic","Resmî Gazete":"--t-rg","Danıştay (VUK 359)":"--t-danistay","Anayasa Mahkemesi":"--t-aym"};
 const ORDER = Object.keys(TYPES);
 const IC = {
   "Haber": '<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/>',
@@ -831,10 +831,9 @@ const IC = {
   "İç Genelge":'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
   "Resmî Gazete":'<path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v10a2 2 0 0 1-2 2M8 9h5M8 13h5M8 17h3"/>',
   "Danıştay (VUK 359)":'<path d="m14 13-7.5 7.5a2.1 2.1 0 0 1-3-3L11 10"/><path d="m16 16 6-6M8 8l6-6M9 7l8 8M21 11l-8-8"/>',
-  "Yargıtay (Ceza)":'<path d="m14.5 12.5-8 8a2.12 2.12 0 1 1-3-3l8-8"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/>',
   "Anayasa Mahkemesi":'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'
 };
-const SHORT = t => ({"Danıştay (VUK 359)":"Danıştay","Yargıtay (Ceza)":"Yargıtay","Anayasa Mahkemesi":"AYM","Resmî Gazete":"R. Gazete"}[t] || t);
+const SHORT = t => ({"Danıştay (VUK 359)":"Danıştay","Anayasa Mahkemesi":"AYM","Resmî Gazete":"R. Gazete"}[t] || t);
 const icon = (t, n = 20) => `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${IC[t] || IC["Tümü"]}</svg>`;
 
 const $ = id => document.getElementById(id);
@@ -1310,7 +1309,7 @@ function _render(){
         <span class="tb"><em class="num" data-n="${n}">${n}</em><b>${esc(SHORT(t))}</b>${cls ? `<small>${wk ? `Son 7 günde +${wk}` : "Son 7 günde yeni yok"}</small>` : ""}
         ${cls === "xl" && latest[t] ? `<i class="last">${esc(latest[t].title)}</i>` : ""}</span>${spark(series[t], !!cls)}</button>`; };
     $("grid").className = "grid bento";
-    $("grid").innerHTML = ORDER.filter(t => t !== "Yargıtay (Ceza)" || items.some(i => i.tur === t)).map(bento).join("") + (() => { const P = 'class="tile all pair"', ws = me.watch_words || [], wu = watchUnread();
+    $("grid").innerHTML = ORDER.map(bento).join("") + (() => { const P = 'class="tile all pair"', ws = me.watch_words || [], wu = watchUnread();
         const t = [unreadCount ? wide("__unread", bell, "Okunmamış", unreadCount, unreadCount) : "", stars.size ? wide("__star", ICON_STAR(true), "Kaydedilenler", stars.size, 0) : "",
           `<button class="tile all" data-t="__piyasa"><span class="ic">${ICON_COIN}</span><span><b>Döviz ve Altın</b><small id="pyMini">${piyasaMini()}</small></span></button>`,
           `<button class="tile all" data-t="__watch"><span class="ic">${ICON_SEARCH}</span><span><b>Takip Listem</b><small>${ws.length ? `${watchHits.size} kayıt · ${ws.length} konu` : "Konu ekleyin"}</small></span>${wu ? `<span class="nb">${wu}</span>` : ""}</button>`,
@@ -1630,7 +1629,7 @@ async function toolEmsal(){
   const opt = (a, v) => a.map(([k, l]) => `<option value="${k}"${k === v ? " selected" : ""}>${l}</option>`).join("");
   const qt = quotaText();
   $("toolBody").innerHTML = `<div class="tcard"><div class="tt">Emsal Bul <span>Karar · Özelge · Tebliğ</span></div>
-      <div class="thelp" style="margin-top:0">Seçtiğiniz konudaki Danıştay, AYM ve Yargıtay kararlarını, özelge, tebliğ ve sirkülerleri bulur. Her biri için sonucu, ortaya koyduğu ilkeyi ve raporda nasıl kullanılabileceğini kısaca yazar.</div>
+      <div class="thelp" style="margin-top:0">Seçtiğiniz konudaki Danıştay ve AYM kararlarını, özelge, tebliğ ve sirkülerleri bulur. Her biri için sonucu, ortaya koyduğu ilkeyi ve raporda nasıl kullanılabileceğini kısaca yazar.</div>
       <div class="kwarn" style="margin:0 0 10px"><b>Mükellefe ait hiçbir bilgi yazmayınız</b> (ad/unvan, VKN/TCKN, adres, IBAN, plaka, belge numarası). Belge yüklenemez; sonuç sunucuda saklanmaz.</div>
       <div class="tf"><label>Konu<select id="emKonu">${opt(TS_KONU, emForm.konu)}</select></label></div>
       <div class="tf"><label>Ayrıntı (isteğe bağlı)<textarea id="emAc" rows="2" maxlength="600" placeholder="Örn. ispat yükü, mal teslimi yokluğu">${esc(emForm.aciklama)}</textarea></label></div>
@@ -1790,7 +1789,7 @@ async function toolAsk(){
   if(aiChat){ return renderAiChat(); }
   $("toolBody").innerHTML = `<div class="tcard"><div class="tt">Mevzuat Asistanı <span>Yapay zekâ</span></div>
       <div class="kwarn" style="margin:0 0 10px">Resmî belge, inceleme raporu, gizli/hizmete özel yazı ve mükellefe ait kimlik bilgisi (ad, TCKN/VKN, adres) yüklemeyiniz. Yüklenenler yurt dışındaki yapay zekâ hizmetine iletilir. <a href="hukuki.html#mahremiyet" target="_blank" style="color:inherit;font-weight:700">Ayrıntı</a></div>
-      <div class="thelp" style="margin-top:0">Öncelikle Yargıtay, Danıştay ve Anayasa Mahkemesi kararlarına, sonra kanun, tebliğ, sirküler ve özelgelere dayanarak kaynak göstererek yanıtlar. Fotoğraf veya PDF yükleyip inceletebilirsiniz. Sohbetleriniz yalnızca size görünür.</div>
+      <div class="thelp" style="margin-top:0">Öncelikle Danıştay ve Anayasa Mahkemesi kararlarına, sonra kanun, tebliğ, sirküler ve özelgelere dayanarak kaynak göstererek yanıtlar. Fotoğraf veya PDF yükleyip inceletebilirsiniz. Sohbetleriniz yalnızca size görünür.</div>
       ${quotaText() ? `<div class="thelp" style="margin:0 0 8px">${quotaText()}</div>` : ""}<div class="row" style="gap:8px;margin-top:6px"><button class="btn" id="aiNew" style="flex:1">Yeni Sohbet</button>${aiQuota && aiQuota.limit != null ? `<button class="btn ghost" id="aiBuy" style="flex:1">Kredi Yükle</button>` : ""}</div></div>
     ${aiChats.length ? `<div class="sect">Sohbetlerim</div><div class="list">${aiChats.map(c => `<button class="li room" data-chat="${c.id}"><div class="rav" style="--c:var(--t-danistay)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg></div><div class="grow"><b class="rn">${esc(c.title)}</b><small>${esc(dayLabel(c.updated_at))}</small></div></button>`).join("")}</div>` : ""}`;
   const buy = $("aiBuy"); if(buy) buy.onclick = () => { aiCredit = true; renderCredit(); };
@@ -2224,7 +2223,7 @@ function openNote(id){
 }
 
 /* ---------------- haftalık özet ---------------- */
-const WEEK_PRI = ["Kanun", "CB Kararı", "Tebliğ", "Sirküler", "İç Genelge", "Anayasa Mahkemesi", "Danıştay (VUK 359)", "Yargıtay (Ceza)", "Resmî Gazete", "Özelge"];
+const WEEK_PRI = ["Kanun", "CB Kararı", "Tebliğ", "Sirküler", "İç Genelge", "Anayasa Mahkemesi", "Danıştay (VUK 359)", "Resmî Gazete", "Özelge"];
 function openWeekly(){
   closeSheet();
   const since = Date.now() - 7 * 864e5;
