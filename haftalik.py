@@ -10,10 +10,10 @@ TR = timezone(timedelta(hours=3))
 DAY, HOUR = 4, 17  # Cuma 17:00
 # Öne çıkan başlık seçilirken önem sırası
 PRIORITY = ["Kanun", "CB Kararı", "Tebliğ", "Sirküler", "İç Genelge", "Anayasa Mahkemesi", "Danıştay (VUK 359)",
-            "Yargıtay (Ceza)", "Resmî Gazete", "Özelge"]
+            "Resmî Gazete", "Özelge"]
 PLURAL = {"Özelge": "özelge", "Tebliğ": "tebliğ", "Sirküler": "sirküler", "Kanun": "kanun", "CB Kararı": "CB kararı",
           "İç Genelge": "iç genelge", "Resmî Gazete": "Resmî Gazete kaydı", "Anayasa Mahkemesi": "AYM kararı",
-          "Danıştay (VUK 359)": "Danıştay kararı", "Yargıtay (Ceza)": "Yargıtay kararı"}
+          "Danıştay (VUK 359)": "Danıştay kararı"}
 MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
 
