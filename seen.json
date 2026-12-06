@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1706,
+    "ok": 1707,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2581,
+    "ok": 2582,
     "down": false
    }
   },
@@ -122,6 +122,38 @@
  },
  "uyari_son": {
   "meteo": {
+   "2": [
+    {
+     "n": "2026120602",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli yağış",
+      "Kar"
+     ],
+     "k": [
+      "kuvvetli yağış",
+      "kar"
+     ],
+     "m": "Kuvvetli yağmur (21-50 kg/m2) , 1100-1200 metre rakım üzeri yükseklerinde kuvvetli ve yer yer yer yoğun (20 cm üzeri) olmak üzere kar yağışları bekleniyor. Pazartesi sabah saatlerinde etkisini kaybetmesi beklenen kuvvetli yağışlarla birlikte ulaşımda aksamalar, buzlanma ve don, tipi, heyelan, su baskını gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-06T14:00:00.000Z",
+     "e": "2026-12-07T07:00:00.000Z"
+    }
+   ],
+   "46": [
+    {
+     "n": "2026120601",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "1000-1200 metre rakım üzeri yükseklerinde kuvvetli (10-20 cm) ve yer yer yer yoğun (20 cm üzeri) olmak üzere kar yağışları bekleniyor. Pazartesi sabah saatlerinde etkisini kaybetmesi beklenen kuvvetli kar yağışlarıyla birlikte ulaşımda aksamalar, buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-06T14:00:00.000Z",
+     "e": "2026-12-07T05:00:00.000Z"
+    }
+   ],
    "34": [
     {
      "n": "2026120503",
