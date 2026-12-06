@@ -23,7 +23,7 @@
   "1238397100",
   "1238559100"
  ],
- "teblig_full_scan": "05.12.2026",
+ "teblig_full_scan": "06.12.2026",
  "last_teblig_id": 11923,
  "last_kanun_id": 661,
  "last_sirkuler_id": 1150,
@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1700,
+    "ok": 1701,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2575,
+    "ok": 2576,
     "down": false
    }
   },
