@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1811,
+    "ok": 1812,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2686,
+    "ok": 2687,
     "down": false
    }
   },
@@ -633,34 +633,6 @@
      "m": "Kuvvetli (10-20 cm) ve yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yer yer kuvvetli rüzgar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-06T18:00:00.000Z",
      "e": "2026-12-07T18:00:00.000Z"
-    }
-   ],
-   "62": [
-    {
-     "n": "2026120614",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, kuvvetli buzlanma ve don, yer yer kuvvetli rüzgar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-06T17:00:00.000Z",
-     "e": "2026-12-07T12:00:00.000Z"
-    },
-    {
-     "n": "2026120613",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yüksek kesimleri başta olmak üzere kuvvetli (10-20 cm) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yer yer kuvvetli rüzgar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-06T17:00:00.000Z",
-     "e": "2026-12-07T12:00:00.000Z"
     }
    ],
    "24": [
