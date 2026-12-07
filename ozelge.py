@@ -252,7 +252,8 @@ def get_resmi_gazete():
     # Sayfa yapısı değişirse "vergiyle ilgili 0" sessizce sürmesin: hiç günlük bağlantı yoksa kaynak alınamadı sayılır
     if not seen:
         raise RuntimeError("Resmî Gazete sayfasında günlük içerik bağlantısı bulunamadı (sayfa yapısı değişmiş olabilir)")
-    print(f"Resmî Gazete: sayfada {len(seen)} başlık, vergiyle ilgili {len(out)}")
+    gunler = sorted({m.group(1) for h in seen for m in [re.search(r"/(\d{8})", h)] if m})
+    print(f"Resmî Gazete: sayfada {len(seen)} başlık, vergiyle ilgili {len(out)}, sayı tarihi {gunler[-1] if gunler else '?'}")
     return out
 
 
