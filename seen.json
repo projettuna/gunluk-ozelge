@@ -93,7 +93,7 @@
   "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf",
   "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf"
  ],
- "no_ozelge_notice": "06.12.2026",
+ "no_ozelge_notice": "07.12.2026",
  "last_ozelge_mail": "18.11.2026",
  "release_notified": "2.7",
  "release_day": {
@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1847,
+    "ok": 1848,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2722,
+    "ok": 2723,
     "down": false
    }
   },
@@ -392,21 +392,6 @@
      "e": "2026-12-07T20:59:00.000Z"
     }
    ],
-   "55": [
-    {
-     "n": "2026120626",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "500 metre rakım üzerinde , zamanla soğumayla 200-300 m rakım üzeri yükseklerde kuvvetli (10-20 cm üzeri) kar yağışları bklendiğinden ulaşımda aksamalar, buzlanma ve don , tipi gibi olumszuluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-06T15:00:00.000Z",
-     "e": "2026-12-07T15:00:00.000Z"
-    }
-   ],
    "73": [
     {
      "n": "2026120625",
@@ -633,21 +618,6 @@
      "m": "Kuvvetli (10-20 cm) ve yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yer yer kuvvetli rüzgar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-06T18:00:00.000Z",
      "e": "2026-12-07T18:00:00.000Z"
-    }
-   ],
-   "24": [
-    {
-     "n": "2026120612",
-     "r": "orange",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, kuvvetli buzlanma ve don, yer yer kuvvetli rüzgar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-06T16:00:00.000Z",
-     "e": "2026-12-07T15:00:00.000Z"
     }
    ],
    "54": [
