@@ -100,18 +100,18 @@
   "2.7": "2026-11-09"
  },
  "madde_last_id": 580,
- "madde_text_day": "2026-12-06",
+ "madde_text_day": "2026-12-07",
  "event_remind_day": "2026-12-06",
  "uyari": {
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1729,
+    "ok": 1730,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2604,
+    "ok": 2605,
     "down": false
    }
   },
@@ -150,19 +150,6 @@
      "m": "Kuzey yönlerden kuvvetli rüzgar ve fırtına (50-70 ) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, kar yağışı veya kar örtüsü olan yerlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-07T03:00:00.000Z",
      "e": "2026-12-08T20:00:00.000Z"
-    },
-    {
-     "n": "2026120601",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "1000-1200 metre rakım üzeri yükseklerinde kuvvetli (10-20 cm) ve yer yer yer yoğun (20 cm üzeri) olmak üzere kar yağışları bekleniyor. Pazartesi sabah saatlerinde etkisini kaybetmesi beklenen kuvvetli kar yağışlarıyla birlikte ulaşımda aksamalar, buzlanma ve don, tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-06T14:00:00.000Z",
-     "e": "2026-12-07T05:00:00.000Z"
     }
    ],
    "80": [
