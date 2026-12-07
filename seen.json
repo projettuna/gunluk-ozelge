@@ -106,19 +106,20 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1771,
+    "ok": 1772,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2646,
+    "ok": 2647,
     "down": false
    }
   },
   "kesinti": {},
   "meteo_sent": {},
   "init": true,
-  "bitti": {}
+  "bitti": {},
+  "meteo_err": 1
  },
  "uyari_son": {
   "meteo": {
