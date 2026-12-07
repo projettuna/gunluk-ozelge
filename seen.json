@@ -23,7 +23,7 @@
   "1238397100",
   "1238559100"
  ],
- "teblig_full_scan": "06.12.2026",
+ "teblig_full_scan": "07.12.2026",
  "last_teblig_id": 11923,
  "last_kanun_id": 661,
  "last_sirkuler_id": 1150,
@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1726,
+    "ok": 1727,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2601,
+    "ok": 2602,
     "down": false
    }
   },
@@ -911,51 +911,6 @@
      "m": "Kar yağışlarının kuvvetli (5-20 cm) olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-06T14:00:00.000Z",
      "e": "2026-12-07T09:00:00.000Z"
-    }
-   ],
-   "42": [
-    {
-     "n": "2026120501",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kar yağışlarının kuvvetli (5-20 cm) olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-06T11:00:00.000Z",
-     "e": "2026-12-07T03:00:00.000Z"
-    }
-   ],
-   "51": [
-    {
-     "n": "2026120501",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kar yağışlarının kuvvetli (5-20 cm) olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-06T11:00:00.000Z",
-     "e": "2026-12-07T03:00:00.000Z"
-    }
-   ],
-   "70": [
-    {
-     "n": "2026120501",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kar yağışlarının kuvvetli (5-20 cm) olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-06T11:00:00.000Z",
-     "e": "2026-12-07T03:00:00.000Z"
     }
    ]
   }
