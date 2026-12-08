@@ -19,3 +19,19 @@ for (kalip, uzun), n in sekil.most_common(40):
     print(n, "uzun-başlık" if uzun else "kısa", kalip)
 for anahtar in ("eskiler", "html-content", "fihrist", "iframe", "data-", ".htm", ".pdf", "api/", "ajax", "fetch("):
     print("geçiş sayısı", anahtar, page.count(anahtar))
+
+from urllib.parse import urljoin
+for href in sorted({h for h, _ in links if "eskiler" in h}):
+    kalip = re.sub(r"https?://[^/]+", "", href)
+    if not href.split("?")[0].endswith(".htm"):
+        print("atlanan", kalip)
+        continue
+    try:
+        alt = ozelge.http(urljoin(ozelge.RG, href))
+    except Exception as e:
+        print("alt sayfa alınamadı", kalip, type(e).__name__)
+        continue
+    al = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', alt, re.S)
+    uzun = [h for h, i in al if len(ozelge.strip_tags(i)) >= 10]
+    print("alt sayfa", kalip, "uzunluk", len(alt), "bağlantı", len(al), "uzun-başlıklı", len(uzun),
+          "eskiler içeren", sum("eskiler" in h for h in uzun), "göreli .htm", sum(h.endswith(".htm") and "/" not in h for h in uzun))
