@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2007,
+    "ok": 2008,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2882,
+    "ok": 2883,
     "down": false
    }
   },
@@ -135,51 +135,6 @@
  },
  "uyari_son": {
   "meteo": {
-   "1": [
-    {
-     "n": "2026120642",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden kuvvetli rüzgar ve fırtına (50-70 ) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, kar yağışı veya kar örtüsü olan yerlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-07T03:00:00.000Z",
-     "e": "2026-12-08T20:00:00.000Z"
-    }
-   ],
-   "46": [
-    {
-     "n": "2026120642",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden kuvvetli rüzgar ve fırtına (50-70 ) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, kar yağışı veya kar örtüsü olan yerlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-07T03:00:00.000Z",
-     "e": "2026-12-08T20:00:00.000Z"
-    }
-   ],
-   "80": [
-    {
-     "n": "2026120642",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Kuzey yönlerden kuvvetli rüzgar ve fırtına (50-70 ) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, kar yağışı veya kar örtüsü olan yerlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-07T03:00:00.000Z",
-     "e": "2026-12-08T20:00:00.000Z"
-    }
-   ],
    "37": [
     {
      "n": "2026120803",
