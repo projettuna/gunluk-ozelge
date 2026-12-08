@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 1916,
+    "ok": 1917,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 2791,
+    "ok": 2792,
     "down": false
    }
   },
@@ -360,6 +360,40 @@
      "m": "Karla karışık yağmur ve kar şeklinde görülecek yağışların 100 metre rakım üzerinde kuvvetli (10-20 cm) , yüksek rakıma sahip bölgelerde yer yer yoğun (20 cm üzeri) olması bekleniyor. Salı günü öğle saatlerinden sonra etkisini kaybetmesi beklenen kar yağışlarıyla birlikte ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-06T16:00:00.000Z",
      "e": "2026-12-08T09:00:00.000Z"
+    }
+   ],
+   "14": [
+    {
+     "n": "2026120801",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "kar",
+      "fırtına"
+     ],
+     "m": "Yağışların; kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-12-09T07:00:00.000Z",
+     "e": "2026-12-09T18:00:00.000Z"
+    }
+   ],
+   "78": [
+    {
+     "n": "2026120801",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "kar",
+      "fırtına"
+     ],
+     "m": "Yağışların; kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-12-09T07:00:00.000Z",
+     "e": "2026-12-09T18:00:00.000Z"
     }
    ]
   }
