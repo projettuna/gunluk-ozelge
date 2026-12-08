@@ -42,3 +42,20 @@ for m in re.finditer(r"ajax|\$\.get|\$\.post|url\s*:", page):
 for href, inner in links:
     if "eskiler" in href:
         print("başlık", ozelge.strip_tags(inner)[:150])
+
+# Günün tam fihristi ayrı bir sayfada mı? Aday adresleri say.
+import datetime
+for geri in (0, 1, 2):
+    g = datetime.datetime.utcnow() + datetime.timedelta(hours=3) - datetime.timedelta(days=geri)
+    for aday in (f"eskiler/{g:%Y}/{g:%m}/{g:%Y%m%d}.htm", f"fihrist?tarih={g:%Y-%m-%d}"):
+        try:
+            alt = ozelge.http(ozelge.RG + aday)
+        except Exception as e:
+            print("aday alınamadı", aday, type(e).__name__, str(e)[:60])
+            continue
+        al = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', alt, re.S)
+        print("aday", aday, "uzunluk", len(alt), "bağlantı", len(al),
+              "uzun-başlıklı", sum(len(ozelge.strip_tags(i)) >= 10 for _, i in al),
+              "eskiler geçişi", alt.count("eskiler"), ".htm geçişi", alt.count(".htm"))
+for m in re.finditer(r"fihrist", page):
+    print("fihrist bağlamı", " ".join(page[max(0, m.start() - 80):m.start() + 120].split())[:200])
