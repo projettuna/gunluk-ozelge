@@ -35,3 +35,10 @@ for href in sorted({h for h, _ in links if "eskiler" in h}):
     uzun = [h for h, i in al if len(ozelge.strip_tags(i)) >= 10]
     print("alt sayfa", kalip, "uzunluk", len(alt), "bağlantı", len(al), "uzun-başlıklı", len(uzun),
           "eskiler içeren", sum("eskiler" in h for h in uzun), "göreli .htm", sum(h.endswith(".htm") and "/" not in h for h in uzun))
+
+# Sitenin kendi (herkese açık) betiğindeki veri uçları ve günün başlıkları
+for m in re.finditer(r"ajax|\$\.get|\$\.post|url\s*:", page):
+    print("uç", " ".join(page[max(0, m.start() - 60):m.start() + 160].split())[:220])
+for href, inner in links:
+    if "eskiler" in href:
+        print("başlık", ozelge.strip_tags(inner)[:150])
