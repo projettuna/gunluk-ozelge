@@ -124,8 +124,10 @@ def zamanlayici():
 def database():
     rows, _ = db("items?select=created_at,tur&order=created_at.desc&limit=1")
     last = ts(rows[0]["created_at"]) if rows else None
-    if not last or NOW - last > timedelta(days=4):
-        bad("tazelik", "uyari", "4 gündür hiç yeni kayıt eklenmedi; kaynak siteler değişmiş olabilir")
+    # Kaynaklar (özelge, tebliğ, Danıştay, vergiyle ilgili Resmî Gazete) bir haftadan uzun sessiz kalabiliyor;
+    # taramanın çalıştığı ve kaynaklara erişildiği ayrıca denetlendiği için eşik geniş tutulur.
+    if not last or NOW - last > timedelta(days=14):
+        bad("tazelik", "uyari", "14 gündür hiç yeni kayıt eklenmedi; kaynak siteler değişmiş olabilir")
 
 
 def setup():
