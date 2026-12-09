@@ -106,12 +106,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2148,
+    "ok": 2149,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3023,
+    "ok": 3024,
     "down": false
    }
   },
@@ -148,106 +148,6 @@
      "m": "Batı ve güneybatı yönlerden kuvvetli rüzgar ve fırtına (50-70 km/saat, yer yer 80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç ve direklerin devrilmesi, kar örtüsü olan bölgelerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır..",
      "b": "2026-12-09T07:20:00.000Z",
      "e": "2026-12-10T18:00:00.000Z"
-    }
-   ],
-   "37": [
-    {
-     "n": "2026120803",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli yağış",
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "kar",
-      "kuvvetli yağış",
-      "fırtına"
-     ],
-     "m": "Yağışların batı ve kuzeybatı yönlerden kuvvetli rüzgar (40-60 km/sa) ile birlikte kıyı şeridinde yer yer karla karışık yağmur olmak üzere kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-09T07:00:00.000Z",
-     "e": "2026-12-09T18:00:00.000Z"
-    }
-   ],
-   "67": [
-    {
-     "n": "2026120802",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "kar",
-      "fırtına"
-     ],
-     "m": "Yağışların; batı ve kuzeybatı yönlerden kuvvetli rüzgar (40-60 km/sa) ile birlikte, 100 m üzeri rakımlı yerlerde kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-09T07:00:00.000Z",
-     "e": "2026-12-09T18:00:00.000Z"
-    }
-   ],
-   "74": [
-    {
-     "n": "2026120802",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "kar",
-      "fırtına"
-     ],
-     "m": "Yağışların; batı ve kuzeybatı yönlerden kuvvetli rüzgar (40-60 km/sa) ile birlikte, 100 m üzeri rakımlı yerlerde kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-09T07:00:00.000Z",
-     "e": "2026-12-09T18:00:00.000Z"
-    }
-   ],
-   "81": [
-    {
-     "n": "2026120802",
-     "r": "yellow",
-     "h": [
-      "Kar",
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "kar",
-      "fırtına"
-     ],
-     "m": "Yağışların; batı ve kuzeybatı yönlerden kuvvetli rüzgar (40-60 km/sa) ile birlikte, 100 m üzeri rakımlı yerlerde kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-09T07:00:00.000Z",
-     "e": "2026-12-09T18:00:00.000Z"
-    }
-   ],
-   "14": [
-    {
-     "n": "2026120801",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların; kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-09T07:00:00.000Z",
-     "e": "2026-12-09T18:00:00.000Z"
-    }
-   ],
-   "78": [
-    {
-     "n": "2026120801",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların; kuvvetli kar (5-20 cm) yağışı şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-09T07:00:00.000Z",
-     "e": "2026-12-09T18:00:00.000Z"
     }
    ]
   }
