@@ -108,12 +108,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2250,
+    "ok": 2251,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3125,
+    "ok": 3126,
     "down": false
    }
   },
@@ -270,6 +270,47 @@
      "m": "Kuvvetli (21-50 kg/m2) sağanak ve yer yer gök gürültülü sağanak yağışlarla birlikte yıldırım, küçük çaplı dolu, hortum oluşma riski, ulaşımda aksamalar, sel, su baskını ve yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-10T10:00:42.164Z",
      "e": "2026-12-11T07:00:42.164Z"
+    }
+   ],
+   "7": [
+    {
+     "n": "2026121017",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli (21-50 kg/m2) sağanak, soğumayla birlikte kuvvetli karla karışık yağmur beklendiğinden, ulaşımda aksamalar, ani sel, su baskını, yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-11T03:00:48.076Z",
+     "e": "2026-12-11T20:59:48.076Z"
+    },
+    {
+     "n": "2026121016",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak"
+     ],
+     "k": [
+      "sağanak ve fırtına"
+     ],
+     "m": "Kuvvetli (21-50 kg/m2) sağanak ve yer yer gök gürültülü sağanak yağış beklendiğinden, yıldırım, küçük çaplı dolu, hortum oluşma riski, ulaşımda aksamalar, ani sel, su baskını, yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-10T21:00:19.856Z",
+     "e": "2026-12-11T18:00:19.856Z"
+    },
+    {
+     "n": "2026121015",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak"
+     ],
+     "k": [
+      "sağanak ve fırtına"
+     ],
+     "m": "Kuvvetli (21-50 kg/m2) sağanak ve yer yer gök gürültülü sağanak yağış beklendiğinden, yıldırım, küçük çaplı dolu, hortum oluşma riski, ulaşımda aksamalar, ani sel, su baskını, yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-10T21:00:13.329Z",
+     "e": "2026-12-11T20:59:13.329Z"
     }
    ],
    "21": [
