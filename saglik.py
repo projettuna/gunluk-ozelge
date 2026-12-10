@@ -54,6 +54,7 @@ def ts(s):
 
 
 problems = {}  # anahtar -> (seviye, mesaj); seviye: "kritik" | "uyari"
+YUMUSAK = ("altin", "kur")  # anlık dış kaynak kesintisinde hemen uyarı gitmesin
 
 
 def check(name, fn):
@@ -421,6 +422,16 @@ def main():
     except Exception:  # noqa: BLE001
         st = {}
     old = st.get("open", {})
+    # Dış kaynağa bağlı, kendiliğinden düzelen kontroller: art arda 3 turda (yaklaşık 45 dk) bozuksa sorun sayılır
+    strikes = st.get("strikes", {})
+    for k in YUMUSAK:
+        if k in problems:
+            strikes[k] = int(strikes.get(k, 0)) + 1
+            if strikes[k] < 3 and k not in old:
+                del problems[k]
+        else:
+            strikes.pop(k, None)
+    st["strikes"] = strikes
     hour = datetime.now(TR).hour
     night = hour >= 23 or hour < 7
     new = {k: v for k, v in problems.items() if k not in old}
