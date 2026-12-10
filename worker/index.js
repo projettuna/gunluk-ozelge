@@ -572,7 +572,17 @@ async function tcmb(iso) {
   return { error: "kur alınamadı" };
 }
 async function metal(sym) {
-  try { const r = await fetch(`https://api.gold-api.com/price/${sym}`, { headers: { "User-Agent": "TMPRO-kur" } }); if (!r.ok) return null; const j = await r.json(); return num(j.price) ? { usd: num(j.price), at: j.updatedAt || null } : null; } catch { return null; }
+  try { const r = await fetch(`https://api.gold-api.com/price/${sym}`, { headers: { "User-Agent": "TMPRO-kur" } }); if (r.ok) { const j = await r.json(); if (num(j.price)) return { usd: num(j.price), at: j.updatedAt || null }; } } catch { /* yedek kaynağa geç */ }
+  // Yedek kaynak: vadeli işlem fiyatı (spot fiyata çok yakın); ana kaynak yanıt vermezse kullanılır
+  for (const host of ["query1", "query2"]) {
+    try {
+      const r = await fetch(`https://${host}.finance.yahoo.com/v8/finance/chart/${sym === "XAG" ? "SI" : "GC"}=F?interval=1d&range=1d`, { headers: { "User-Agent": "Mozilla/5.0 (compatible; TMPRO-kur)" } });
+      if (!r.ok) continue;
+      const m = (await r.json())?.chart?.result?.[0]?.meta;
+      if (num(m?.regularMarketPrice)) return { usd: num(m.regularMarketPrice), at: m.regularMarketTime ? new Date(m.regularMarketTime * 1000).toISOString() : null };
+    } catch { /* sıradaki */ }
+  }
+  return null;
 }
 
 // ---- Zamanlayıcı: GitHub Actions taramalarını zamanında başlatır
