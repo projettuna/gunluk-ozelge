@@ -108,12 +108,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2421,
+    "ok": 2422,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3296,
+    "ok": 3297,
     "down": false
    }
   },
