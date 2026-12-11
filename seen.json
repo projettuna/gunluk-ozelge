@@ -108,12 +108,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2406,
+    "ok": 2407,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3281,
+    "ok": 3282,
     "down": false
    }
   },
@@ -657,5 +657,5 @@
    ]
   }
  },
- "weekly_sent": "2026-49"
+ "weekly_sent": "2026-50"
 }
