@@ -102,19 +102,19 @@
  "release_day": {
   "2.7": "2026-11-09"
  },
- "madde_last_id": 583,
- "madde_text_day": "2026-12-11",
+ "madde_last_id": 584,
+ "madde_text_day": "2026-12-12",
  "event_remind_day": "2026-12-11",
  "uyari": {
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2443,
+    "ok": 2444,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3318,
+    "ok": 3319,
     "down": false
    }
   },
