@@ -109,12 +109,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2448,
+    "ok": 2449,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3323,
+    "ok": 3324,
     "down": false
    }
   },
@@ -499,6 +499,111 @@
      "m": "Sağanak ve yer yer gök gürültülü sağanak yağışların kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, yerel küçük çaplı dolu, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşma riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-12T05:00:00.000Z",
      "e": "2026-12-13T05:00:00.000Z"
+    }
+   ],
+   "37": [
+    {
+     "n": "2026121204",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-13T07:00:00.000Z",
+     "e": "2026-12-13T16:00:00.000Z"
+    }
+   ],
+   "57": [
+    {
+     "n": "2026121204",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-13T07:00:00.000Z",
+     "e": "2026-12-13T16:00:00.000Z"
+    }
+   ],
+   "67": [
+    {
+     "n": "2026121203",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-13T00:00:00.000Z",
+     "e": "2026-12-13T11:00:00.000Z"
+    }
+   ],
+   "74": [
+    {
+     "n": "2026121203",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-13T00:00:00.000Z",
+     "e": "2026-12-13T11:00:00.000Z"
+    }
+   ],
+   "78": [
+    {
+     "n": "2026121203",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-13T00:00:00.000Z",
+     "e": "2026-12-13T11:00:00.000Z"
+    }
+   ],
+   "14": [
+    {
+     "n": "2026121202",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-12T23:00:00.000Z",
+     "e": "2026-12-13T09:00:00.000Z"
+    }
+   ],
+   "81": [
+    {
+     "n": "2026121201",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-12T22:00:00.000Z",
+     "e": "2026-12-13T09:00:00.000Z"
     }
    ]
   }
