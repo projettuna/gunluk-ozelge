@@ -110,12 +110,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2483,
+    "ok": 2484,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3358,
+    "ok": 3359,
     "down": false
    }
   },
@@ -126,21 +126,6 @@
  },
  "uyari_son": {
   "meteo": {
-   "19": [
-    {
-     "n": "2026121213",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yüksek kesimleri başta olmak üzere kuvvetli (8-20 cm) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma, don ve tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-13T11:00:00.000Z",
-     "e": "2026-12-13T20:00:00.000Z"
-    }
-   ],
    "5": [
     {
      "n": "2026121212",
