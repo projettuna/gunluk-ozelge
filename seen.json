@@ -110,12 +110,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2462,
+    "ok": 2463,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3337,
+    "ok": 3338,
     "down": false
    }
   },
@@ -418,19 +418,6 @@
      "m": "Zamanla yüksek kesimleri karla karışık yağmur ve kar olmak üzere sağanak yağışların yerel kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yağış anında kuvvetli rüzgar ve kar yağışı görülecek yerlerde buzlanma ve don ile ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-12T09:00:00.000Z",
      "e": "2026-12-13T07:00:00.000Z"
-    },
-    {
-     "n": "2026121109",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kuvvetli yağış"
-     ],
-     "m": "Sağanak yağışların yerel kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yağış anında kuvvetli rüzgar ile ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-12T09:00:00.000Z",
-     "e": "2026-12-13T00:00:00.000Z"
     }
    ],
    "16": [
@@ -465,19 +452,6 @@
      "m": "Zamanla yüksek kesimleri karla karışık yağmur ve kar olmak üzere sağanak yağışların yerel kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yağış anında kuvvetli rüzgar ve kar yağışı görülecek yerlerde buzlanma ve don ile ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-12T09:00:00.000Z",
      "e": "2026-12-13T07:00:00.000Z"
-    },
-    {
-     "n": "2026121109",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kuvvetli yağış"
-     ],
-     "m": "Sağanak yağışların yerel kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yağış anında kuvvetli rüzgar ile ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-12T09:00:00.000Z",
-     "e": "2026-12-13T00:00:00.000Z"
     }
    ],
    "41": [
@@ -529,21 +503,6 @@
      "m": "Zamanla yüksek kesimleri karla karışık yağmur ve kar olmak üzere sağanak yağışların yerel kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yağış anında kuvvetli rüzgar ve kar yağışı görülecek yerlerde buzlanma ve don ile ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-12T09:00:00.000Z",
      "e": "2026-12-13T07:00:00.000Z"
-    }
-   ],
-   "34": [
-    {
-     "n": "2026121109",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış"
-     ],
-     "k": [
-      "kuvvetli yağış"
-     ],
-     "m": "Sağanak yağışların yerel kuvvetli (21-50 kg/m2) olması beklendiğinden sel, su baskını, yağış anında kuvvetli rüzgar ile ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-12T09:00:00.000Z",
-     "e": "2026-12-13T00:00:00.000Z"
     }
    ],
    "7": [
