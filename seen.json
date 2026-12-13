@@ -110,12 +110,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2476,
+    "ok": 2477,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3351,
+    "ok": 3352,
     "down": false
    }
   },
@@ -200,19 +200,6 @@
     }
    ],
    "37": [
-    {
-     "n": "2026121205",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-13T03:00:00.000Z",
-     "e": "2026-12-13T13:00:00.000Z"
-    },
     {
      "n": "2026121204",
      "r": "yellow",
