@@ -97,7 +97,7 @@
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
  ],
- "no_ozelge_notice": "12.12.2026",
+ "no_ozelge_notice": "13.12.2026",
  "last_ozelge_mail": "18.11.2026",
  "release_notified": "2.7",
  "release_day": {
@@ -110,12 +110,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2478,
+    "ok": 2479,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3353,
+    "ok": 3354,
     "down": false
    }
   },
@@ -227,25 +227,6 @@
      "m": "600 metre rakım üzeri yükseklerinde kuvvetli (5-20 cm ) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-13T07:00:00.000Z",
      "e": "2026-12-13T16:00:00.000Z"
-    }
-   ],
-   "7": [
-    {
-     "n": "2026121107",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar",
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar",
-      "sağanak ve fırtına"
-     ],
-     "m": "İç ve yüksek kesimlerinde zamanla kuvvetli karla karışık yağmur ve yer yer yoğun kar olmak üzere sağanak ve gök gürültülü sağanak yağışların çok kuvvetli şiddetli (51-100 kg/m2) olması beklendiğinden başta geçitlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi, sel, su baskını, yıldırım, yerel küçük çaplı dolu, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşma riski gibi…",
-     "b": "2026-12-12T21:00:00.000Z",
-     "e": "2026-12-13T15:00:00.000Z"
     }
    ]
   }
