@@ -65,7 +65,12 @@ MADDE_359 = re.compile(
 )
 
 
+_BASLANGIC = time.monotonic()
+TUR_BUTCESI = 200  # sn; tur bu süreyi aşınca kalan istekler kısa süreyle denenir (kaynaklar topluca erişilmezken tur 5 dk sınırına takılmasın)
+
+
 def http(url, body=None, timeout=60):
+    timeout = max(8, min(timeout, TUR_BUTCESI - (time.monotonic() - _BASLANGIC)))
     headers = {"User-Agent": UA, "Accept": "application/json, text/html"}
     data = None
     if body is not None:
