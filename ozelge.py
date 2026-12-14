@@ -66,6 +66,7 @@ MADDE_359 = re.compile(
 
 
 _BASLANGIC = time.monotonic()
+os.environ["TUR_BITIS"] = str(time.time() + 200)  # uyari.py aynı bütçeyi kullanır
 TUR_BUTCESI = 200  # sn; tur bu süreyi aşınca kalan istekler kısa süreyle denenir (kaynaklar topluca erişilmezken tur 5 dk sınırına takılmasın)
 
 

@@ -12,6 +12,9 @@ Depo herkese açık: loglara ve seen.json'a kimlik yazılmaz (yalnızca il plaka
 import json
 import math
 import os
+import signal
+import threading
+import time
 import re
 import sys
 from datetime import datetime, timedelta, timezone
@@ -51,8 +54,24 @@ MS_DURUM = {"servicedegradation": "aksama", "service degradation": "aksama", "se
 
 
 def get(url, headers=UA, timeout=20):
-    with urlopen(Request(url, headers=headers), timeout=timeout) as r:
-        return r.status, r.read(600000).decode("utf-8", "replace")
+    # Tur süre bütçesi (ozelge.py TUR_BITIS) dolduysa kısa denenir; ayrıca isteğin tamamına duvar saati sınırı konur,
+    # çünkü urlopen süresi her adres ve her okuma için ayrı işler ve erişilemeyen site turu dakikalarca tutabilir.
+    bitis = float(os.environ.get("TUR_BITIS") or 0)
+    if bitis:
+        timeout = max(6, min(timeout, bitis - time.time()))
+    alarm = hasattr(signal, "SIGALRM") and threading.current_thread() is threading.main_thread()
+    if alarm:
+        def _sure_doldu(*_):
+            raise TimeoutError("istek süresi doldu")
+        eski = signal.signal(signal.SIGALRM, _sure_doldu)
+        signal.alarm(int(timeout) + 3)
+    try:
+        with urlopen(Request(url, headers=headers), timeout=timeout) as r:
+            return r.status, r.read(600000).decode("utf-8", "replace")
+    finally:
+        if alarm:
+            signal.alarm(0)
+            signal.signal(signal.SIGALRM, eski)
 
 
 def _load(name):
