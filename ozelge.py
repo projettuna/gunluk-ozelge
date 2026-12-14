@@ -22,9 +22,11 @@ import html
 import json
 import os
 import re
+import signal
 import smtplib
 import ssl
 import sys
+import threading
 import time
 from datetime import datetime, timezone, timedelta
 from email.mime.multipart import MIMEMultipart
@@ -70,8 +72,21 @@ def http(url, body=None, timeout=60):
         headers["Content-Type"] = "application/json; charset=UTF-8"
         data = json.dumps(body).encode()
     req = Request(url, data=data, headers=headers, method="POST" if data is not None else "GET")
-    with urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+    # urlopen'ın süresi her adres ve her okuma için ayrı işler; ulaşılamayan bir site turu dakikalarca tutabiliyordu.
+    # Bu yüzden isteğin tamamına ayrıca duvar saati sınırı konur (yalnızca ana iş parçacığında çalışır).
+    alarm = hasattr(signal, "SIGALRM") and threading.current_thread() is threading.main_thread()
+    if alarm:
+        def _sure_doldu(*_):
+            raise TimeoutError("istek süresi doldu")
+        eski = signal.signal(signal.SIGALRM, _sure_doldu)
+        signal.alarm(int(timeout) + 5)
+    try:
+        with urlopen(req, timeout=timeout) as r:
+            return r.read().decode("utf-8", "replace")
+    finally:
+        if alarm:
+            signal.alarm(0)
+            signal.signal(signal.SIGALRM, eski)
 
 
 def strip_tags(s):
