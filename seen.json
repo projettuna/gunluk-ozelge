@@ -111,12 +111,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 2679,
+    "ok": 2680,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 3554,
+    "ok": 3555,
     "down": false
    }
   },
@@ -185,6 +185,70 @@
      "m": "Sağanak ve gök gürültülü sağanak kuvvetli (21-60 kg/m2) olması beklendiğinden sel, su baskını, yıldırım, kıyı kesimlerde hortum riski ve ulaşımda aksamalar gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-15T08:00:00.000Z",
      "e": "2026-12-16T00:00:00.000Z"
+    }
+   ],
+   "8": [
+    {
+     "n": "2026121505",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli…",
+     "b": "2026-12-16T05:00:00.000Z",
+     "e": "2026-12-17T03:00:00.000Z"
+    }
+   ],
+   "53": [
+    {
+     "n": "2026121505",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli…",
+     "b": "2026-12-16T05:00:00.000Z",
+     "e": "2026-12-17T03:00:00.000Z"
+    }
+   ],
+   "61": [
+    {
+     "n": "2026121504",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-16T03:00:00.000Z",
+     "e": "2026-12-17T03:00:00.000Z"
+    },
+    {
+     "n": "2026121503",
+     "r": "yellow",
+     "h": [
+      "Kar",
+      "Kuvvetli yağış"
+     ],
+     "k": [
+      "kar",
+      "kuvvetli yağış"
+     ],
+     "m": "Kuvvetli (30-60 kg/m2) sağanak yağış bekleniyor. Yağışların 1000 metre rakım üzerinde kar olarak başlayacağı zamanla soğumayla kar yağışlarının 300-400 metre rakım üzerinde de kuvvetli ve yer yer yoğun (20 cm üzeri) olacağı tahmin ediliyor. Kuvvetli yağışlarla birlikte ulaşımda aksamalar, heyelan, su baskını, buzlanma ve don, kuvvetli rüzgar ve yükseklerde tipi gibi olumsuzluklara karşı dikkatli…",
+     "b": "2026-12-16T03:00:00.000Z",
+     "e": "2026-12-17T03:00:00.000Z"
     }
    ],
    "28": [
