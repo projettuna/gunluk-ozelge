@@ -53,12 +53,18 @@ MS_DURUM = {"servicedegradation": "aksama", "service degradation": "aksama", "se
             "investigation suspended": "inceleniyor"}
 
 
+_ERISILEMEYEN = set()  # bu turda zaman aşımına uğrayan siteler
+
+
 def get(url, headers=UA, timeout=20):
     # Tur süre bütçesi (ozelge.py TUR_BITIS) dolduysa kısa denenir; ayrıca isteğin tamamına duvar saati sınırı konur,
     # çünkü urlopen süresi her adres ve her okuma için ayrı işler ve erişilemeyen site turu dakikalarca tutabilir.
     bitis = float(os.environ.get("TUR_BITIS") or 0)
     if bitis:
         timeout = max(6, min(timeout, bitis - time.time()))
+    host = url.split("/")[2] if "//" in url else url
+    if host in _ERISILEMEYEN:
+        raise TimeoutError("bu turda erişilemedi")
     alarm = hasattr(signal, "SIGALRM") and threading.current_thread() is threading.main_thread()
     if alarm:
         def _sure_doldu(*_):
@@ -68,6 +74,10 @@ def get(url, headers=UA, timeout=20):
     try:
         with urlopen(Request(url, headers=headers), timeout=timeout) as r:
             return r.status, r.read(600000).decode("utf-8", "replace")
+    except Exception as e:  # noqa: BLE001
+        if isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError):
+            _ERISILEMEYEN.add(host)
+        raise
     finally:
         if alarm:
             signal.alarm(0)

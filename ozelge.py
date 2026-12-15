@@ -32,7 +32,8 @@ from datetime import datetime, timezone, timedelta
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import formatdate, make_msgid, formataddr
-from urllib.parse import quote
+from urllib.error import URLError
+from urllib.parse import quote, urlsplit
 from urllib.request import Request, urlopen
 
 OZELGE_API = "https://gib.gov.tr/api/gibportal/mevzuat/ozelge/list?page=0&size={size}&sortFieldName=id&sortType=DESC"
@@ -66,12 +67,17 @@ MADDE_359 = re.compile(
 
 
 _BASLANGIC = time.monotonic()
-os.environ["TUR_BITIS"] = str(time.time() + 200)  # uyari.py aynı bütçeyi kullanır
-TUR_BUTCESI = 200  # sn; tur bu süreyi aşınca kalan istekler kısa süreyle denenir (kaynaklar topluca erişilmezken tur 5 dk sınırına takılmasın)
+_ERISILEMEYEN = set()
+os.environ["TUR_BITIS"] = str(time.time() + 150)  # uyari.py aynı bütçeyi kullanır
+TUR_BUTCESI = 150  # sn; tur bu süreyi aşınca kalan istekler kısa süreyle denenir (kaynaklar topluca erişilmezken tur 5 dk sınırına takılmasın)
 
 
 def http(url, body=None, timeout=60):
     timeout = max(8, min(timeout, TUR_BUTCESI - (time.monotonic() - _BASLANGIC)))
+    # Bu turda bir kez zaman aşımına uğrayan siteye yeniden beklenmez (bazı çalıştırıcılar kimi sitelere hiç ulaşamıyor)
+    host = urlsplit(url).netloc
+    if host in _ERISILEMEYEN:
+        raise URLError("bu turda erişilemedi")
     headers = {"User-Agent": UA, "Accept": "application/json, text/html"}
     data = None
     if body is not None:
@@ -89,6 +95,10 @@ def http(url, body=None, timeout=60):
     try:
         with urlopen(req, timeout=timeout) as r:
             return r.read().decode("utf-8", "replace")
+    except Exception as e:  # noqa: BLE001
+        if isinstance(e, TimeoutError) or isinstance(getattr(e, "reason", None), TimeoutError):
+            _ERISILEMEYEN.add(host)
+        raise
     finally:
         if alarm:
             signal.alarm(0)
