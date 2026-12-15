@@ -934,6 +934,11 @@ def main():
     if first_ozelge:
         new_oz = ozelgeler[:10]
     print(f"Özelge: son görülen {last_id}, yeni {len(new_oz)}")
+    if ozelgeler:
+        # Kaynağın gerçekten sessiz mi yoksa listenin mi değiştiğini günlükten görebilmek için (yalnızca sayı ve tarih)
+        tarihler = sorted((it["meta"].split(" · ")[0] for it in ozelgeler if re.match(r"\d{2}\.\d{2}\.\d{4}", it["meta"])),
+                          key=lambda t: t[6:] + t[3:5] + t[:2])
+        print(f"Özelge listesi: {len(ozelgeler)} kayıt, en büyük no {max(it['id'] for it in ozelgeler)}, en yeni tarih {tarihler[-1] if tarihler else '?'}")
 
     # Danıştay VUK 359 kararları (hata olursa özelgeleri engellemesin)
     new_k, karar_ids, karar_intro = [], None, None
