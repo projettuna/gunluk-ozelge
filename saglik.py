@@ -59,7 +59,13 @@ YUMUSAK = ("altin", "kur")  # anlık dış kaynak kesintisinde hemen uyarı gitm
 
 def check(name, fn):
     try:
-        fn()
+        try:
+            fn()
+        except Exception as e:  # noqa: BLE001
+            # Anlık ağ takılması (zaman aşımı vb.) yöneticiye "kritik" uyarı olarak gitmesin: bir kez yeniden denenir
+            print(f"… {name}: {type(e).__name__}, yeniden deneniyor")
+            time.sleep(8)
+            fn()
         print(f"✓ {name}")
     except Exception as e:  # noqa: BLE001
         problems.setdefault(name, ("kritik", f"{name}: kontrol hatası ({type(e).__name__})"))
