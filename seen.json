@@ -83,7 +83,8 @@
   "3f74fda2-2bcc-2e07-cba9-d70341eac100",
   "cf5e7e20-d83b-c191-5aef-aea5db7b85ae",
   "a197642b-592f-0273-fcf4-c14f6dd49c2c",
-  "26c50c85-1b90-49e4-b3f1-46e26ef679b5"
+  "26c50c85-1b90-49e4-b3f1-46e26ef679b5",
+  "0cc65f7f-7a65-c870-d77d-1ffcd34743cd"
  ],
  "rg_seen": [
   "https://www.resmigazete.gov.tr/eskiler/2026/11/20261110-6.htm",
@@ -108,19 +109,19 @@
  "release_day": {
   "2.7": "2026-11-09"
  },
- "madde_last_id": 594,
+ "madde_last_id": 595,
  "madde_text_day": "2026-12-17",
  "event_remind_day": "2026-12-17",
  "uyari": {
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 5,
+    "ok": 6,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 5,
+    "ok": 6,
     "down": false
    }
   },
