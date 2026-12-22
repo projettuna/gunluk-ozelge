@@ -116,12 +116,12 @@
  "uyari": {
   "probe": {
    "gib_dvd": {
-    "fail": 1,
+    "fail": 2,
     "ok": 0,
     "down": false
    },
    "earsiv": {
-    "fail": 1,
+    "fail": 2,
     "ok": 0,
     "down": false
    }
