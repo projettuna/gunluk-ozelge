@@ -117,12 +117,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 27,
+    "ok": 28,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 27,
+    "ok": 28,
     "down": false
    }
   },
@@ -133,66 +133,6 @@
  },
  "uyari_son": {
   "meteo": {
-   "9": [
-    {
-     "n": "2026122102",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Aralıklı ve yerel olarak kuvvetli (21-50 kg/m²) yağışlar beklendiğinden sel, su baskını, yıldırım, heyelan, kuvvetli rüzgar, yerel dolu yağışı, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-22T06:00:00.000Z",
-     "e": "2026-12-22T20:59:00.000Z"
-    }
-   ],
-   "10": [
-    {
-     "n": "2026122102",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Aralıklı ve yerel olarak kuvvetli (21-50 kg/m²) yağışlar beklendiğinden sel, su baskını, yıldırım, heyelan, kuvvetli rüzgar, yerel dolu yağışı, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-22T06:00:00.000Z",
-     "e": "2026-12-22T20:59:00.000Z"
-    }
-   ],
-   "35": [
-    {
-     "n": "2026122102",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Aralıklı ve yerel olarak kuvvetli (21-50 kg/m²) yağışlar beklendiğinden sel, su baskını, yıldırım, heyelan, kuvvetli rüzgar, yerel dolu yağışı, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-22T06:00:00.000Z",
-     "e": "2026-12-22T20:59:00.000Z"
-    }
-   ],
-   "45": [
-    {
-     "n": "2026122102",
-     "r": "yellow",
-     "h": [
-      "Gök gürültülü sağanak"
-     ],
-     "k": [
-      "sağanak ve fırtına"
-     ],
-     "m": "Aralıklı ve yerel olarak kuvvetli (21-50 kg/m²) yağışlar beklendiğinden sel, su baskını, yıldırım, heyelan, kuvvetli rüzgar, yerel dolu yağışı, kıyı kesimlerde hortum riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-22T06:00:00.000Z",
-     "e": "2026-12-22T20:59:00.000Z"
-    }
-   ],
    "39": [
     {
      "n": "2026122203",
