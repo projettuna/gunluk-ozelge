@@ -120,12 +120,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 16,
+    "ok": 17,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 16,
+    "ok": 17,
     "down": false
    }
   },
@@ -135,7 +135,38 @@
   "bitti": {}
  },
  "uyari_son": {
-  "meteo": {}
+  "meteo": {
+   "17": [
+    {
+     "n": "2026122401",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak"
+     ],
+     "k": [
+      "sağanak ve fırtına"
+     ],
+     "m": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-24T19:00:00.000Z",
+     "e": "2026-12-25T12:00:00.000Z"
+    }
+   ],
+   "10": [
+    {
+     "n": "2026122402",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak"
+     ],
+     "k": [
+      "sağanak ve fırtına"
+     ],
+     "m": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve hortum gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-24T22:00:00.000Z",
+     "e": "2026-12-25T12:00:00.000Z"
+    }
+   ]
+  }
  },
  "weekly_sent": "2026-51"
 }
