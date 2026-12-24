@@ -107,7 +107,7 @@
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-5.htm",
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-7.htm"
  ],
- "no_ozelge_notice": "23.12.2026",
+ "no_ozelge_notice": "24.12.2026",
  "last_ozelge_mail": "18.11.2026",
  "release_notified": "2.7",
  "release_day": {
@@ -120,12 +120,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 21,
+    "ok": 22,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 21,
+    "ok": 22,
     "down": false
    }
   },
