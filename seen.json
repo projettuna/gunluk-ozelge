@@ -120,12 +120,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 27,
+    "ok": 28,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 27,
+    "ok": 28,
     "down": false
    }
   },
@@ -190,6 +190,51 @@
      "m": "Aralıklı ve yerel olmak üzere kuvvetli (21-50 kg/m²) sağanak ve gök gürültülü sağanak yağış beklendiğinden sel, su baskını, heyelan, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-24T19:00:00.000Z",
      "e": "2026-12-25T12:00:00.000Z"
+    }
+   ],
+   "52": [
+    {
+     "n": "2026122410",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Ordu'nun iç ve yükseklerinde güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimler tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-25T03:00:00.000Z",
+     "e": "2026-12-25T20:59:00.000Z"
+    }
+   ],
+   "37": [
+    {
+     "n": "2026122409",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimler tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-25T03:00:00.000Z",
+     "e": "2026-12-25T13:00:00.000Z"
+    }
+   ],
+   "57": [
+    {
+     "n": "2026122409",
+     "r": "yellow",
+     "h": [
+      "Kuvvetli rüzgâr ve fırtına"
+     ],
+     "k": [
+      "fırtına"
+     ],
+     "m": "Güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimler tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
+     "b": "2026-12-25T03:00:00.000Z",
+     "e": "2026-12-25T13:00:00.000Z"
     }
    ],
    "7": [
