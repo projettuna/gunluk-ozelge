@@ -150,6 +150,7 @@ jobs:
           if [ "${{ inputs.ictihat_test }}" = "kesik_say" ]; then KESIK=say python tools/kesik_not.py; exit 0; fi
           if [ "${{ inputs.ictihat_test }}" = "altin_tani" ]; then python tools/altin_tani.py; exit 0; fi
           if [ "${{ inputs.ictihat_test }}" = "rg_tani" ]; then python tools/rg_tani.py; exit 0; fi
+          if [ "${{ inputs.ictihat_test }}" = "dns_tani" ]; then python tools/dns_tani.py; exit 0; fi
           if [ "${{ inputs.ictihat_test }}" = "danistay" ]; then python tools/danistay_tani.py; exit 0; fi
           if [ "${{ inputs.ictihat_test }}" = "danistay_baglanti" ]; then BAGLANTI=1 python tools/danistay_tani.py; exit 0; fi
           if [ "${{ inputs.ictihat_test }}" = "bildirim" ]; then python tools/bildirim_tani.py; exit 0; fi
