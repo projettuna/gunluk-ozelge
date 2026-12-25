@@ -23,6 +23,7 @@ import json
 import os
 import re
 import signal
+import socket
 import smtplib
 import ssl
 import sys
@@ -72,7 +73,48 @@ os.environ["TUR_BITIS"] = str(time.time() + 150)  # uyari.py aynı bütçeyi kul
 TUR_BUTCESI = 150  # sn; tur bu süreyi aşınca kalan istekler kısa süreyle denenir (kaynaklar topluca erişilmezken tur 5 dk sınırına takılmasın)
 
 
+# Alan adı çözümlenemezse (25.12.2026: Resmî Gazete'nin ad sunucuları yanıt vermedi, site ayaktaydı) adres
+# herkese açık bir çözümleyiciden, o da olmazsa bilinen son adresten alınır. Sertifika yine alan adına göre doğrulanır.
+_DNS_YEDEK = {}
+_BILINEN_IP = {"www.resmigazete.gov.tr": "212.174.186.1"}
+_getaddrinfo = socket.getaddrinfo
+
+
+def _getaddrinfo_yedekli(host, *a, **k):
+    return _getaddrinfo(_DNS_YEDEK.get(host, host), *a, **k)
+
+
+socket.getaddrinfo = _getaddrinfo_yedekli
+
+
+def _dns_yedek(host):
+    """Alan adının adresini sistem çözümleyicisi dışında bulur; bulursa True döner."""
+    if host in _DNS_YEDEK:
+        return False
+    ip = None
+    try:
+        with urlopen(Request(f"https://dns.google/resolve?name={quote(host)}&type=A", headers={"Accept": "application/dns-json"}), timeout=8) as r:
+            ip = next((x["data"] for x in json.loads(r.read()).get("Answer", []) if x.get("type") == 1), None)
+    except Exception:  # noqa: BLE001
+        pass
+    ip = ip or _BILINEN_IP.get(host)
+    if not ip:
+        return False
+    _DNS_YEDEK[host] = ip
+    print(f"Alan adı çözümlenemedi, yedek adres kullanılıyor: {host}")
+    return True
+
+
 def http(url, body=None, timeout=60):
+    try:
+        return _http(url, body, timeout)
+    except URLError as e:
+        if isinstance(e.reason, socket.gaierror) and _dns_yedek(urlsplit(url).hostname):
+            return _http(url, body, timeout)
+        raise
+
+
+def _http(url, body=None, timeout=60):
     timeout = max(8, min(timeout, TUR_BUTCESI - (time.monotonic() - _BASLANGIC)))
     # Bu turda bir kez zaman aşımına uğrayan siteye yeniden beklenmez (bazı çalıştırıcılar kimi sitelere hiç ulaşamıyor)
     host = urlsplit(url).netloc

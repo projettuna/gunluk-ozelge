@@ -207,6 +207,7 @@ def sources():
         jid = json.loads(body)["jobs"][0]["id"]
         code, log, _ = http(f"https://api.github.com/repos/{REPO}/actions/jobs/{jid}/logs", headers=h)
         if code != 200:
+            print(f"  kaynaklar: tarama günlüğü okunamadı ({code}), kontrol yapılamadı")
             return
         names = set()
         for line in log.splitlines():
@@ -214,6 +215,7 @@ def sources():
             if " alınamadı" in line and not line.startswith(("Metin", "Müfettiş")):
                 names.add(line.split(" alınamadı")[0].strip())
         fails = names if fails is None else fails & names
+    print(f"  kaynaklar: {len(runs)} tarama incelendi, hepsinde alınamayan kaynak {len(fails or [])}")
     for n in sorted(fails or []):
         crit = any(k in n for k in ("Özelge", "Resmî Gazete", "Tebliğ"))
         bad("kaynak_" + n[:30], "kritik" if crit else "uyari", f"{n} son 4 taramada alınamadı; kaynak site değişmiş veya kapalı olabilir")
