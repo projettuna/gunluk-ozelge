@@ -11,7 +11,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from urllib.error import HTTPError
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
 APP = "https://tmpro.tmproapp.workers.dev/"
 SB = os.environ.get("SUPABASE_URL", "").rstrip("/")
@@ -188,6 +188,23 @@ def main_job():
         bad("tarama_gecikme", "kritik", "Otomatik tarama 3 saattir başarıyla çalışmadı")
 
 
+class _YonlendirmeYok(HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def job_log(url, headers):
+    """GitHub günlüğü imzalı bir depolama adresine yönlendirir; yetki başlığı oraya taşınırsa 401 döner, bu yüzden ikinci istek başlıksız yapılır."""
+    try:
+        with build_opener(_YonlendirmeYok).open(Request(url, headers={"User-Agent": "TMPRO-nobetci/1.0", **headers}), timeout=30) as r:
+            return r.status, r.read().decode("utf-8", "replace"), {}
+    except HTTPError as e:
+        hedef = e.headers.get("Location") if e.code in (301, 302, 303, 307, 308) else None
+        if not hedef:
+            return e.code, "", {}
+    return http(hedef)
+
+
 def sources():
     """Son 4 zamanlanmış taramanın hepsinde aynı kaynak alınamadıysa uyarır (Özelge/Resmî Gazete acil)."""
     if not GH or not REPO:
@@ -205,14 +222,15 @@ def sources():
         if code != 200:
             return
         jid = json.loads(body)["jobs"][0]["id"]
-        code, log, _ = http(f"https://api.github.com/repos/{REPO}/actions/jobs/{jid}/logs", headers=h)
+        code, log, _ = job_log(f"https://api.github.com/repos/{REPO}/actions/jobs/{jid}/logs", h)
         if code != 200:
             print(f"  kaynaklar: tarama günlüğü okunamadı ({code}), kontrol yapılamadı")
             return
         names = set()
         for line in log.splitlines():
             line = line.split(" ", 1)[-1]
-            if " alınamadı" in line and not line.startswith(("Metin", "Müfettiş")):
+            # Gece yarısı yalnızca Resmî Gazete'ye bakılan turlarda öbür kaynakların atlanması arıza değildir
+            if " alınamadı" in line and "yalnızca Resmî Gazete turu" not in line and not line.startswith(("Metin", "Müfettiş")):
                 names.add(line.split(" alınamadı")[0].strip())
         fails = names if fails is None else fails & names
     print(f"  kaynaklar: {len(runs)} tarama incelendi, hepsinde alınamayan kaynak {len(fails or [])}")
