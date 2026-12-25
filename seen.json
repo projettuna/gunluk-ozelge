@@ -121,13 +121,13 @@
  "uyari": {
   "probe": {
    "gib_dvd": {
-    "fail": 1,
-    "ok": 0,
+    "fail": 0,
+    "ok": 1,
     "down": false
    },
    "earsiv": {
-    "fail": 1,
-    "ok": 0,
+    "fail": 0,
+    "ok": 1,
     "down": false
    }
   },
@@ -138,51 +138,6 @@
  },
  "uyari_son": {
   "meteo": {
-   "28": [
-    {
-     "n": "2026122411",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Yüksek kesimleri başta olmak üzere güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-25T03:00:00.000Z",
-     "e": "2026-12-25T20:59:00.000Z"
-    }
-   ],
-   "61": [
-    {
-     "n": "2026122411",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Yüksek kesimleri başta olmak üzere güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-25T03:00:00.000Z",
-     "e": "2026-12-25T20:59:00.000Z"
-    }
-   ],
-   "52": [
-    {
-     "n": "2026122410",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Ordu'nun iç ve yükseklerinde güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-25T03:00:00.000Z",
-     "e": "2026-12-25T20:59:00.000Z"
-    }
-   ],
    "7": [
     {
      "n": "2026122408",
