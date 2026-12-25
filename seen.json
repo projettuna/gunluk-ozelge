@@ -121,13 +121,13 @@
  "uyari": {
   "probe": {
    "gib_dvd": {
-    "fail": 0,
-    "ok": 40,
+    "fail": 1,
+    "ok": 0,
     "down": false
    },
    "earsiv": {
-    "fail": 0,
-    "ok": 40,
+    "fail": 1,
+    "ok": 0,
     "down": false
    }
   },
@@ -138,21 +138,6 @@
  },
  "uyari_son": {
   "meteo": {
-   "60": [
-    {
-     "n": "2026122412",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli rüzgâr ve fırtına"
-     ],
-     "k": [
-      "fırtına"
-     ],
-     "m": "Güney yönlerden kuvvetli rüzgar ve fırtına (50-80 km/sa) beklendiğinden ulaşımda aksamalar, çatı uçması, ağaç devrilmesi, soba ve doğal gaz kaynaklı zehirlenmeler, kar örtüsü olan yüksek kesimlerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-25T03:00:00.000Z",
-     "e": "2026-12-25T20:00:00.000Z"
-    }
-   ],
    "28": [
     {
      "n": "2026122411",
