@@ -121,13 +121,13 @@
  "uyari": {
   "probe": {
    "gib_dvd": {
-    "fail": 0,
-    "ok": 10,
+    "fail": 1,
+    "ok": 0,
     "down": false
    },
    "earsiv": {
-    "fail": 0,
-    "ok": 10,
+    "fail": 1,
+    "ok": 0,
     "down": false
    }
   },
@@ -137,7 +137,104 @@
   "bitti": {}
  },
  "uyari_son": {
-  "meteo": {}
+  "meteo": {
+   "33": [
+    {
+     "n": "2026122604",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak",
+      "Kar"
+     ],
+     "k": [
+      "sağanak ve fırtına",
+      "kar"
+     ],
+     "m": "Yağışların, kuvvetli (21-60 kg/m2) sağanak ve gök gürültülü sağanak zamanla 1200 metre üzeri kesimlerde karla karışık yağmur ver kuvvetli kar şeklinde olması beklendiğinden sel, su baskını, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşması riski ile kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara…",
+     "b": "2026-12-27T09:00:00.000Z",
+     "e": "2026-12-28T00:00:00.000Z"
+    }
+   ],
+   "7": [
+    {
+     "n": "2026122603",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak"
+     ],
+     "k": [
+      "sağanak ve fırtına"
+     ],
+     "m": "Yağışların, çok kuvvetli ve yer yer şiddetli (51-100 kg/m2) sağanak ve gök gürültülü sağanak şeklinde olması beklendiğinden sel, su baskını, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşması riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-12-26T21:00:00.000Z",
+     "e": "2026-12-28T00:00:00.000Z"
+    },
+    {
+     "n": "2026122601",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak",
+      "Kar"
+     ],
+     "k": [
+      "sağanak ve fırtına",
+      "kar"
+     ],
+     "m": "Yağışların, kuvvetli sağanak ve gök gürültülü sağanak zamanla 1200 metre üzeri kesimlerde karla karışık yağmur ver kuvvetli kar şeklinde olması beklendiğinden sel, su baskını, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşması riski ile kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı…",
+     "b": "2026-12-26T21:00:00.000Z",
+     "e": "2026-12-28T00:00:00.000Z"
+    }
+   ],
+   "48": [
+    {
+     "n": "2026122602",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak"
+     ],
+     "k": [
+      "sağanak ve fırtına"
+     ],
+     "m": "Yağışların, kuvvetli sağanak ve gök gürültülü sağanak şeklinde olması beklendiğinden sel, su baskını, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşması riski gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-12-26T21:00:00.000Z",
+     "e": "2026-12-27T15:00:00.000Z"
+    }
+   ],
+   "15": [
+    {
+     "n": "2026122601",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak",
+      "Kar"
+     ],
+     "k": [
+      "sağanak ve fırtına",
+      "kar"
+     ],
+     "m": "Yağışların, kuvvetli sağanak ve gök gürültülü sağanak zamanla 1200 metre üzeri kesimlerde karla karışık yağmur ver kuvvetli kar şeklinde olması beklendiğinden sel, su baskını, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşması riski ile kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı…",
+     "b": "2026-12-26T21:00:00.000Z",
+     "e": "2026-12-28T00:00:00.000Z"
+    }
+   ],
+   "32": [
+    {
+     "n": "2026122601",
+     "r": "yellow",
+     "h": [
+      "Gök gürültülü sağanak",
+      "Kar"
+     ],
+     "k": [
+      "sağanak ve fırtına",
+      "kar"
+     ],
+     "m": "Yağışların, kuvvetli sağanak ve gök gürültülü sağanak zamanla 1200 metre üzeri kesimlerde karla karışık yağmur ver kuvvetli kar şeklinde olması beklendiğinden sel, su baskını, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar ve kıyı kesimlerde hortum oluşması riski ile kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ve tipi gibi olumsuzluklara karşı…",
+     "b": "2026-12-26T21:00:00.000Z",
+     "e": "2026-12-28T00:00:00.000Z"
+    }
+   ]
+  }
  },
  "weekly_sent": "2026-52"
 }
