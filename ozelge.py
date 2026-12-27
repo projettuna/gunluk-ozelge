@@ -998,6 +998,9 @@ def main():
         if ONLY_RG:
             raise LookupError("yalnızca Resmî Gazete turu")
         kararlar = get_kararlar()
+        # Arama hiç sonuç döndürmüyorsa (bakım ya da uç değişikliği) sessizce "0 karar" sürmesin: kaynak alınamadı sayılır
+        if not kararlar:
+            raise LookupError("arama boş döndü")
         karar_ids = [k["id"] for k in kararlar]
         if "karar_seen" not in state:
             new_k = enrich_kararlar(kararlar[:5])
