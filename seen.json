@@ -122,12 +122,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 77,
+    "ok": 78,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 77,
+    "ok": 78,
     "down": false
    }
   },
@@ -181,64 +181,6 @@
      "m": "Yer yer kuvvetli (21-50 kg/m²) olması beklendiğinden sel, su baskını, ulaşımda aksamalar, yıldırım, yerel dolu yağışı, yağış anında kuvvetli rüzgar gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
      "b": "2026-12-28T11:00:00.000Z",
      "e": "2026-12-29T20:59:00.000Z"
-    }
-   ],
-   "73": [
-    {
-     "n": "2026122703",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yükseklerinde kuvvetli (10-20 cm) yüksek rakımlarda yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-28T03:00:00.000Z",
-     "e": "2026-12-28T20:59:00.000Z"
-    },
-    {
-     "n": "2026122702",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kuvvetli (10-20 cm) yüksek rakımlarda yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-28T03:00:00.000Z",
-     "e": "2026-12-28T20:59:00.000Z"
-    }
-   ],
-   "30": [
-    {
-     "n": "2026122701",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kuvvetli (10-20 cm) yüksek rakımlarda yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-28T03:00:00.000Z",
-     "e": "2026-12-28T20:59:00.000Z"
-    }
-   ],
-   "65": [
-    {
-     "n": "2026122701",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Kuvvetli (10-20 cm) yüksek rakımlarda yer yer yoğun (20 cm üzeri) kar yağışları beklendiğinden ulaşımda aksamalar, buzlanma ve don, yükseklerde tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunmalıdır.",
-     "b": "2026-12-28T03:00:00.000Z",
-     "e": "2026-12-28T20:59:00.000Z"
     }
    ]
   }
