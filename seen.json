@@ -122,12 +122,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 4,
+    "ok": 5,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 4,
+    "ok": 5,
     "down": false
    }
   },
@@ -138,6 +138,36 @@
  },
  "uyari_son": {
   "meteo": {
+   "12": [
+    {
+     "n": "2026122901",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-12-29T19:00:00.000Z",
+     "e": "2026-12-30T17:00:00.000Z"
+    }
+   ],
+   "62": [
+    {
+     "n": "2026122901",
+     "r": "yellow",
+     "h": [
+      "Kar"
+     ],
+     "k": [
+      "kar"
+     ],
+     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
+     "b": "2026-12-29T19:00:00.000Z",
+     "e": "2026-12-30T17:00:00.000Z"
+    }
+   ],
    "1": [
     {
      "n": "2026122801",
