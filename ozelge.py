@@ -33,7 +33,7 @@ from datetime import datetime, timezone, timedelta
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import formatdate, make_msgid, formataddr
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlsplit
 from urllib.request import Request, urlopen
 
@@ -324,6 +324,14 @@ def get_resmi_gazete():
                         "meta": f"Resmî Gazete {d.group(3)}.{d.group(2)}.{d.group(1)}" if d else "Resmî Gazete"})
     # Sayfa yapısı değişirse "vergiyle ilgili 0" sessizce sürmesin: hiç günlük bağlantı yoksa kaynak alınamadı sayılır
     if not seen:
+        # Gece yarısından sonra yeni sayı gecikirse (yıl sonu gibi) ana sayfa boş kalır; günün sayısı henüz yoksa bu bir arıza değildir
+        gun = datetime.now(timezone(timedelta(hours=3)))
+        try:
+            http(f"{RG}eskiler/{gun:%Y}/{gun:%m}/{gun:%Y%m%d}.htm", timeout=30)
+        except HTTPError as e:
+            if e.code == 404:
+                print(f"Resmî Gazete: {gun:%Y%m%d} sayısı henüz yayımlanmadı")
+                return []
         raise RuntimeError("Resmî Gazete sayfasında günlük içerik bağlantısı bulunamadı (sayfa yapısı değişmiş olabilir)")
     gunler = sorted({m.group(1) for h in seen for m in [re.search(r"/(\d{8})", h)] if m})
     print(f"Resmî Gazete: sayfada {len(seen)} başlık, vergiyle ilgili {len(out)}, sayı tarihi {gunler[-1] if gunler else '?'}")
