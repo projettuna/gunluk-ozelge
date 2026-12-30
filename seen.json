@@ -111,7 +111,13 @@
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm",
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
   "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-14.htm",
-  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-15.pdf"
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-15.pdf",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-3.pdf",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-6.pdf",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-7.pdf",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-11.pdf"
  ],
  "no_ozelge_notice": "30.12.2026",
  "last_ozelge_mail": "18.11.2026",
@@ -126,12 +132,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 173,
+    "ok": 174,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 173,
+    "ok": 174,
     "down": false
    }
   },
@@ -155,96 +161,6 @@
      "m": "Yağışların, kuvvetli kar (10-20 cm) ve yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
      "b": "2026-12-30T01:00:00.000Z",
      "e": "2026-12-31T03:00:00.000Z"
-    }
-   ],
-   "13": [
-    {
-     "n": "2026122902",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T22:00:00.000Z",
-     "e": "2026-12-30T23:00:00.000Z"
-    }
-   ],
-   "21": [
-    {
-     "n": "2026122902",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T22:00:00.000Z",
-     "e": "2026-12-30T23:00:00.000Z"
-    }
-   ],
-   "49": [
-    {
-     "n": "2026122902",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T22:00:00.000Z",
-     "e": "2026-12-30T23:00:00.000Z"
-    }
-   ],
-   "56": [
-    {
-     "n": "2026122902",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T22:00:00.000Z",
-     "e": "2026-12-30T23:00:00.000Z"
-    }
-   ],
-   "72": [
-    {
-     "n": "2026122902",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T22:00:00.000Z",
-     "e": "2026-12-30T23:00:00.000Z"
-    }
-   ],
-   "73": [
-    {
-     "n": "2026122902",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli karla karışık yağmur ve kar (10-20 cm), yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T22:00:00.000Z",
-     "e": "2026-12-30T23:00:00.000Z"
     }
    ]
   }
