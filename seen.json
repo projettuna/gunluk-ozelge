@@ -126,12 +126,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 170,
+    "ok": 171,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 170,
+    "ok": 171,
     "down": false
    }
   },
@@ -142,74 +142,6 @@
  },
  "uyari_son": {
   "meteo": {
-   "8": [
-    {
-     "n": "2026122905",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli (21-50 kg/m2) yağmur ve sağanak, iç ve yüksek kesimlerde (800 m üzeri) kuvvetli karla karışık yağmur ve kar şeklinde olması beklendiğinden sel, su baskını, heyelan, kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T21:00:00.000Z",
-     "e": "2026-12-30T20:59:00.000Z"
-    }
-   ],
-   "28": [
-    {
-     "n": "2026122905",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli (21-50 kg/m2) yağmur ve sağanak, iç ve yüksek kesimlerde (800 m üzeri) kuvvetli karla karışık yağmur ve kar şeklinde olması beklendiğinden sel, su baskını, heyelan, kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T21:00:00.000Z",
-     "e": "2026-12-30T20:59:00.000Z"
-    }
-   ],
-   "53": [
-    {
-     "n": "2026122905",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli (21-50 kg/m2) yağmur ve sağanak, iç ve yüksek kesimlerde (800 m üzeri) kuvvetli karla karışık yağmur ve kar şeklinde olması beklendiğinden sel, su baskını, heyelan, kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T21:00:00.000Z",
-     "e": "2026-12-30T20:59:00.000Z"
-    }
-   ],
-   "61": [
-    {
-     "n": "2026122905",
-     "r": "yellow",
-     "h": [
-      "Kuvvetli yağış",
-      "Kar"
-     ],
-     "k": [
-      "kuvvetli yağış",
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli (21-50 kg/m2) yağmur ve sağanak, iç ve yüksek kesimlerde (800 m üzeri) kuvvetli karla karışık yağmur ve kar şeklinde olması beklendiğinden sel, su baskını, heyelan, kar yağışı görülecek yerlerde buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-29T21:00:00.000Z",
-     "e": "2026-12-30T20:59:00.000Z"
-    }
-   ],
    "21": [
     {
      "n": "2026122904",
