@@ -23,7 +23,7 @@
   "1238397100",
   "1238559100"
  ],
- "teblig_full_scan": "30.12.2026",
+ "teblig_full_scan": "31.12.2026",
  "last_teblig_id": 11961,
  "last_kanun_id": 661,
  "last_sirkuler_id": 1150,
@@ -132,12 +132,12 @@
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 178,
+    "ok": 179,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 178,
+    "ok": 179,
     "down": false
    }
   },
@@ -147,23 +147,7 @@
   "bitti": {}
  },
  "uyari_son": {
-  "meteo": {
-   "30": [
-    {
-     "n": "2026122903",
-     "r": "yellow",
-     "h": [
-      "Kar"
-     ],
-     "k": [
-      "kar"
-     ],
-     "m": "Yağışların, kuvvetli kar (10-20 cm) ve yer yer yoğun kar (20 cm üzeri) şeklinde olması beklendiğinden başta buzlanma ve don olayına bağlı ulaşımda aksamalar ile tipi gibi olumsuzluklara karşı dikkatli ve tedbirli olunması gerekmektedir.",
-     "b": "2026-12-30T01:00:00.000Z",
-     "e": "2026-12-31T03:00:00.000Z"
-    }
-   ]
-  }
+  "meteo": {}
  },
  "weekly_sent": "2026-52"
 }
