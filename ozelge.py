@@ -34,7 +34,7 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.utils import formatdate, make_msgid, formataddr
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 OZELGE_API = "https://gib.gov.tr/api/gibportal/mevzuat/ozelge/list?page=0&size={size}&sortFieldName=id&sortType=DESC"
@@ -310,10 +310,29 @@ RG_KEYWORDS = re.compile(
     r"mali müşavir|muhasebe|tevkifat|matrah|amme alacak|varlık barışı|ekonomiye kazandırıl|yeniden değerleme", re.I)
 
 
+def rg_mukerrer(page, en_eski=None):
+    """Ana sayfadaki "Son Mükerrer" bağlantısından mükerrer sayının fihristini okur; (tarih, bağlantı-başlık listesi) döner.
+    en_eski (YYYY-MM-DD) verilirse daha eski mükerrer sayılar atlanır, böylece eski bir sayı yeni diye bildirilmez."""
+    m = re.search(r'href="(/fihrist\?tarih=(\d{4}-\d{2}-\d{2})&(?:amp;)?mukerrer=(\d+))"', page)
+    if not m or (en_eski and m.group(2) < en_eski):
+        return (m.group(2) if m else None), []
+    alt = http(urljoin(RG, m.group(1).replace("&amp;", "&")), timeout=30)
+    return m.group(2), re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', alt, re.S)
+
+
 def get_resmi_gazete():
     page = http(RG)
     out, seen = [], set()
-    for href, inner in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page, re.S):
+    baglantilar = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page, re.S)
+    try:
+        dun = (datetime.now(timezone(timedelta(hours=3))) - timedelta(days=1)).strftime("%Y-%m-%d")
+        mt, ek = rg_mukerrer(page, dun)
+        if ek:
+            print(f"Resmî Gazete mükerrer sayı {mt}: {len(ek)} bağlantı")
+            baglantilar += [(urljoin(RG, h), i) for h, i in ek]
+    except Exception as e:  # noqa: BLE001
+        print(f"Resmî Gazete mükerrer sayı okunamadı: {type(e).__name__}")
+    for href, inner in baglantilar:
         title = re.sub(r"^[–\-\s]+", "", strip_tags(inner))
         if "eskiler" not in href or len(title) < 10 or href in seen:
             continue
