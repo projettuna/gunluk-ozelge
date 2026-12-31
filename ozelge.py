@@ -316,8 +316,12 @@ def rg_mukerrer(page, en_eski=None):
     m = re.search(r'href="(/fihrist\?tarih=(\d{4}-\d{2}-\d{2})&(?:amp;)?mukerrer=(\d+))"', page)
     if not m or (en_eski and m.group(2) < en_eski):
         return (m.group(2) if m else None), []
-    alt = http(urljoin(RG, m.group(1).replace("&amp;", "&")), timeout=30)
-    return m.group(2), re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', alt, re.S)
+    # Ana sayfa yalnız en son mükerrer numarasını gösterir; aynı günün önceki numaraları da okunur
+    out = []
+    for n in range(1, min(int(m.group(3)), 9) + 1):
+        alt = http(f"{RG}fihrist?tarih={m.group(2)}&mukerrer={n}", timeout=30)
+        out += re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', alt, re.S)
+    return m.group(2), out
 
 
 def get_resmi_gazete():
