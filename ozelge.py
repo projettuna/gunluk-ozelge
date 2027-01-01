@@ -328,6 +328,7 @@ def get_resmi_gazete():
     page = http(RG)
     out, seen = [], set()
     baglantilar = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page, re.S)
+    gunluk_var = any("eskiler" in h and len(strip_tags(i)) >= 10 for h, i in baglantilar)
     try:
         dun = (datetime.now(timezone(timedelta(hours=3))) - timedelta(days=1)).strftime("%Y-%m-%d")
         mt, ek = rg_mukerrer(page, dun)
@@ -346,15 +347,15 @@ def get_resmi_gazete():
             out.append({"id": href, "title": title, "url": href,
                         "meta": f"Resmî Gazete {d.group(3)}.{d.group(2)}.{d.group(1)}" if d else "Resmî Gazete"})
     # Sayfa yapısı değişirse "vergiyle ilgili 0" sessizce sürmesin: hiç günlük bağlantı yoksa kaynak alınamadı sayılır
-    if not seen:
+    if not gunluk_var:
         # Gece yarısından sonra yeni sayı gecikirse (yıl sonu gibi) ana sayfa boş kalır; günün sayısı henüz yoksa bu bir arıza değildir
         gun = datetime.now(timezone(timedelta(hours=3)))
         try:
             http(f"{RG}eskiler/{gun:%Y}/{gun:%m}/{gun:%Y%m%d}.htm", timeout=30)
         except HTTPError as e:
             if e.code == 404:
-                print(f"Resmî Gazete: {gun:%Y%m%d} sayısı henüz yayımlanmadı")
-                return []
+                print(f"Resmî Gazete: {gun:%Y%m%d} sayısı henüz yayımlanmadı (mükerrerden {len(seen)} başlık, vergiyle ilgili {len(out)})")
+                return out
         raise RuntimeError("Resmî Gazete sayfasında günlük içerik bağlantısı bulunamadı (sayfa yapısı değişmiş olabilir)")
     gunler = sorted({m.group(1) for h in seen for m in [re.search(r"/(\d{8})", h)] if m})
     print(f"Resmî Gazete: sayfada {len(seen)} başlık, vergiyle ilgili {len(out)}, sayı tarihi {gunler[-1] if gunler else '?'}")
