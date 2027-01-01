@@ -328,7 +328,20 @@ def get_resmi_gazete():
     page = http(RG)
     out, seen = [], set()
     baglantilar = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', page, re.S)
-    gunluk_var = any("eskiler" in h and len(strip_tags(i)) >= 10 for h, i in baglantilar)
+    uzun_eskiler = lambda ls: any("eskiler" in h and len(strip_tags(i)) >= 10 for h, i in ls)  # noqa: E731
+    gunluk_var = uzun_eskiler(baglantilar)
+    if not gunluk_var:
+        # Az içerikli günlerde (resmî tatil gibi) ana sayfa boş kalabiliyor; günün fihristi yedek kaynaktır
+        try:
+            gun = datetime.now(timezone(timedelta(hours=3)))
+            fih = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', http(f"{RG}fihrist?tarih={gun:%Y-%m-%d}", timeout=30), re.S)
+            fih = [(urljoin(RG, h), i) for h, i in fih if f"{gun:%Y%m%d}" in h]
+            if uzun_eskiler(fih):
+                print(f"Resmî Gazete: ana sayfa boş, günün fihristinden {len(fih)} bağlantı okundu")
+                baglantilar += fih
+                gunluk_var = True
+        except Exception as e:  # noqa: BLE001
+            print(f"Resmî Gazete fihristi okunamadı: {type(e).__name__}")
     try:
         dun = (datetime.now(timezone(timedelta(hours=3))) - timedelta(days=1)).strftime("%Y-%m-%d")
         mt, ek = rg_mukerrer(page, dun)
