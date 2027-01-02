@@ -128,18 +128,18 @@
   "2.7": "2026-11-09"
  },
  "madde_last_id": 636,
- "madde_text_day": "2027-01-01",
+ "madde_text_day": "2027-01-02",
  "event_remind_day": "2027-01-01",
  "uyari": {
   "probe": {
    "gib_dvd": {
     "fail": 0,
-    "ok": 4,
+    "ok": 5,
     "down": false
    },
    "earsiv": {
     "fail": 0,
-    "ok": 4,
+    "ok": 5,
     "down": false
    }
   },
